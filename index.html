@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrés Patiño | Senior Data Engineer Portfolio</title>
+  <meta name="description" content="Portafolio técnico de Andrés Patiño, Senior Data Engineer. Arquitecturas Medallion en DuckDB y Apache Parquet, Data Platforms para IA, benchmarking RAG y deduplicación por grafos." />
+  
+  <!-- Open Graph / Social Cards -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Andrés Patiño | Senior Data Engineer" />
+  <meta property="og:description" content="Data Platforms para IA, Lakehouses Medallion en DuckDB & Parquet y pipelines con 100% de idempotencia y validación estricta." />
+  <meta property="og:image" content="docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.drawio.png" />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%230284c7'/><text x='50%' y='55%' dominant-baseline='central' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='900' font-size='42'>AP</text></svg>" />
+
+  <!-- Local Compiled Tailwind CSS (100% Offline & Self-Contained) -->
+  <link rel="stylesheet" href="assets/css/tailwind.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-[#07090e] text-slate-100 min-h-screen relative selection:bg-sky-500/20 selection:text-white">
+
+  <!-- Main Sticky Header / Navbar -->
+  <header class="sticky top-0 z-40 w-full bg-[#0b0e17]/90 border-b border-slate-800/80 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 rounded-lg bg-sky-700 flex items-center justify-center font-bold text-white text-sm shadow-sm group-hover:scale-105 transition-transform">
+          AP
+        </div>
+        <div>
+          <div class="text-sm font-bold text-white tracking-tight leading-none">Andrés Patiño</div>
+          <div class="text-xs font-mono text-sky-400 font-medium tracking-wide mt-0.5">Data Engineer</div>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#proyectos" class="hover:text-sky-400 transition-colors">Proyectos Insignia</a>
+        <a href="#metricas" class="hover:text-sky-400 transition-colors">Métricas</a>
+        <a href="#stack" class="hover:text-sky-400 transition-colors">Stack Técnico</a>
+        <a href="#filosofia" class="hover:text-sky-400 transition-colors">Filosofía</a>
+      </nav>
+
+      <!-- Action Buttons (LinkedIn & Contact) -->
+      <div class="hidden sm:flex items-center gap-3">
+        <a href="https://www.linkedin.com/in/andres-patino-ca/" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-sky-950/40 hover:bg-sky-900/50 text-sky-300 border border-sky-500/30 text-xs font-semibold flex items-center gap-2 transition-colors">
+          <svg class="w-3.5 h-3.5 fill-current" width="14" height="14" viewBox="0 0 24 24">
+            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+          </svg>
+          <span>LinkedIn</span>
+        </a>
+        <button onclick="copyEmail()" class="px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 text-xs font-semibold flex items-center gap-2 transition-colors">
+          <svg class="w-3.5 h-3.5 text-slate-400" width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+          </svg>
+          <span>Copiar Email</span>
+        </button>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div id="mobile-menu" class="hidden md:hidden px-4 pt-2 pb-4 bg-slate-900 border-b border-slate-800 space-y-2">
+      <a href="#proyectos" class="block py-2 text-sm text-slate-300 hover:text-sky-400">Proyectos Insignia</a>
+      <a href="#metricas" class="block py-2 text-sm text-slate-300 hover:text-sky-400">Métricas</a>
+      <a href="#stack" class="block py-2 text-sm text-slate-300 hover:text-sky-400">Stack Técnico</a>
+      <a href="#filosofia" class="block py-2 text-sm text-slate-300 hover:text-sky-400">Filosofía</a>
+      <div class="pt-2 border-t border-slate-800 flex gap-2">
+        <a href="https://www.linkedin.com/in/andres-patino-ca/" target="_blank" class="w-full text-center py-2 rounded bg-sky-500/20 text-sky-400 text-xs font-semibold">LinkedIn</a>
+        <button onclick="copyEmail()" class="w-full py-2 rounded bg-slate-800 text-slate-200 text-xs font-semibold">Email</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative pt-16 pb-20 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto z-10" id="metricas">
+    <div class="text-center max-w-4xl mx-auto">
+      
+      <!-- Status Badge -->
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/50 border border-emerald-500/40 text-emerald-300 text-xs font-medium mb-8">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        Disponible para roles Senior Data Engineer & Data Platform
+      </div>
+
+      <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white mb-6 leading-tight">
+        Ingeniería de Datos de Alto Rendimiento & <span class="text-sky-400">Data Platforms para IA</span>
+      </h1>
+
+      <p class="text-lg sm:text-xl text-slate-300 leading-relaxed mb-10 max-w-3xl mx-auto font-normal">
+        Diseño e implemento plataformas analíticas modernas, arquitecturas <strong class="text-white font-semibold">Medallion en DuckDB & Parquet</strong>, sistemas vectoriales para <strong class="text-white font-semibold">LLMOps</strong> y resolución de entidades por IA con teoría de grafos. Cero pérdida de datos, 100% de reproducibilidad e idempotencia estricta.
+      </p>
+
+      <!-- Hero CTAs -->
+      <div class="flex flex-wrap items-center justify-center gap-4 mb-16">
+        <a href="#proyectos" class="px-6 py-3.5 rounded-xl btn-action-primary font-semibold text-sm flex items-center gap-2">
+          <span>Explorar Casos de Estudio</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+          </svg>
+        </a>
+        <a href="#stack" class="px-6 py-3.5 rounded-xl btn-action-secondary font-semibold text-sm flex items-center gap-2">
+          <span>Stack Tecnológico</span>
+        </a>
+        <a href="https://www.linkedin.com/in/andres-patino-ca/" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl btn-action-secondary font-semibold text-sm flex items-center gap-2">
+          <span>Conectar en LinkedIn</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Live Production Metric Telemetry Ribbon -->
+      <div class="border border-slate-800 rounded-2xl bg-[#0e131f] p-1 shadow-lg" id="hero-stats-container">
+        <!-- Injected dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase: Featured Projects Section -->
+  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10" id="proyectos">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 border-b border-slate-800/80 pb-6">
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          Proyectos Insignia & Casos de Estudio
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl mt-2">
+          Arquitecturas reproducibles con validación estricta, diagramas oficiales Draw.io y suites automatizadas de pruebas en PyTest.
+        </p>
+      </div>
+    </div>
+
+    <!-- Projects Container -->
+    <div id="projects-container">
+      <!-- Dynamically rendered by app.js -->
+    </div>
+  </section>
+
+  <!-- Section: Technical Stack & Capabilities -->
+  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10" id="stack">
+    <div class="text-center max-w-3xl mx-auto mb-12">
+      <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3">
+        Stack Tecnológico Dominado
+      </h2>
+      <p class="text-slate-300 text-sm sm:text-base">
+        Herramientas modernas para ingeniería de datos orientada al alto rendimiento analítico y la confiabilidad.
+      </p>
+    </div>
+
+    <!-- Tech Stack Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="tech-stack-container">
+      <!-- Injected by app.js -->
+    </div>
+  </section>
+
+  <!-- Section: Engineering Philosophy / Production Checklist -->
+  <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto relative z-10" id="filosofia">
+    <div class="editorial-panel p-8 lg:p-12 border border-slate-800">
+      <div class="max-w-4xl">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+          Principios de Ingeniería de Datos
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-8">
+          Un pipeline de datos no está terminado cuando el script finaliza sin errores, sino cuando resiste ejecuciones concurrentes, fallos de red y garantiza contratos de datos inmutables.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 border-t border-slate-800 pt-8">
+          <div>
+            <div class="text-base font-bold text-sky-400 mb-1.5">1. Idempotencia Absoluta</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Re-ejecutar el pipeline 10 veces produce exactamente el mismo estado sin duplicar filas ni lanzar excepciones de clave primaria.</p>
+          </div>
+          <div>
+            <div class="text-base font-bold text-emerald-400 mb-1.5">2. Contratos & Dead Letter Queues</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Cada dato entrante pasa por contratos Pydantic v2. Tuplas anómalas se envían a cuarentena estructurada sin detener el flujo.</p>
+          </div>
+          <div>
+            <div class="text-base font-bold text-teal-400 mb-1.5">3. Eficiencia Algorítmica</div>
+            <p class="text-sm text-slate-300 leading-relaxed">Poda cuadrática O(N) para reducir comparaciones combinatorias masivas a micro-lotes procesables en memoria.</p>
+          </div>
+          <div>
+            <div class="text-base font-bold text-amber-400 mb-1.5">4. CI/CD Quality Gates</div>
+            <p class="text-sm text-slate-300 leading-relaxed">GitHub Actions automatizado que bloquea cualquier regresión de latencia o degradación de precisión en la recuperación.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 bg-[#07090e] py-12 px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <div class="text-sm font-bold text-white">Andrés Patiño</div>
+        <div class="text-xs text-slate-300 mt-0.5">Senior Data Engineer • Medellín, Colombia</div>
+      </div>
+
+      <div class="flex items-center gap-4 text-xs">
+        <a href="https://www.linkedin.com/in/andres-patino-ca/" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-sky-400 transition-colors flex items-center gap-1.5">
+          <span>LinkedIn</span>
+        </a>
+        <span class="text-slate-600">•</span>
+        <a href="https://github.com/git-andres-patino" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-sky-400 transition-colors flex items-center gap-1.5">
+          <span>GitHub</span>
+        </a>
+        <span class="text-slate-600">•</span>
+        <button onclick="copyEmail()" class="text-slate-300 hover:text-emerald-400 transition-colors">
+          andres.patinocas@gmail.com
+        </button>
+      </div>
+
+      <div class="text-xs text-slate-400 font-mono">
+        DuckDB • Parquet • FastEmbed • Python 3.12
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================= -->
+  <!-- UNIVERSAL INTERACTIVE ARCHITECTURE MODAL (Zoom & Pan Viewer) -->
+  <!-- ========================================================================= -->
+  <div id="diagram-modal" class="fixed inset-0 z-50 hidden bg-[#050811]/95 backdrop-blur-md flex flex-col justify-between" role="dialog" aria-modal="true">
+    
+    <!-- Modal Header -->
+    <div class="min-h-[4rem] px-6 py-3.5 bg-[#0b0e17] border-b border-slate-800 flex items-center justify-between flex-shrink-0">
+      <div class="truncate mr-4">
+        <h3 id="modal-title" class="text-base font-bold text-white truncate">Título del Diagrama</h3>
+        <p id="modal-subtitle" class="text-xs text-slate-300 truncate mt-0.5">Subtítulo explicativo</p>
+      </div>
+
+      <!-- Center Controls: Zoom In, Zoom Out, Reset, Format Toggle -->
+      <div class="flex items-center gap-2">
+        <div class="flex items-center bg-slate-900 rounded-lg p-1 border border-slate-700">
+          <button onclick="toggleFormat('svg')" id="btn-fmt-svg" class="px-3 py-1 rounded bg-sky-700 text-white font-semibold text-xs transition-colors">
+            SVG Vector
+          </button>
+          <button onclick="toggleFormat('png')" id="btn-fmt-png" class="px-3 py-1 rounded bg-slate-900 text-slate-300 hover:text-white text-xs transition-colors">
+            PNG 2x
+          </button>
+        </div>
+
+        <div class="flex items-center bg-slate-900 rounded-lg border border-slate-700 text-xs text-slate-200">
+          <button onclick="zoomOut()" class="p-2 hover:text-white hover:bg-slate-800 rounded-l-lg" title="Alejar (-)">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 12H4"/></svg>
+          </button>
+          <span id="zoom-level-display" class="px-3 font-mono font-semibold text-sky-400">100%</span>
+          <button onclick="zoomIn()" class="p-2 hover:text-white hover:bg-slate-800 rounded-r-lg" title="Acercar (+)">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+          </button>
+        </div>
+
+        <button onclick="resetZoom()" class="px-3 py-1.5 bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-lg text-xs font-semibold text-slate-200 transition-colors" title="Restablecer posición y zoom">
+          Centrar
+        </button>
+      </div>
+
+      <!-- Right Action: Download Draw.io & Close -->
+      <div class="flex items-center gap-3">
+        <a id="modal-drawio-link" href="#" download class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-lg text-xs font-mono font-medium text-amber-300 transition-colors">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+          <span>Descargar .drawio</span>
+        </a>
+        <a id="modal-png-link" href="#" target="_blank" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 bg-slate-900 hover:bg-slate-800 border border-slate-700 rounded-lg text-xs font-mono font-medium text-slate-300 transition-colors">
+          <span>Abrir pestaña</span>
+        </a>
+        <button onclick="closeDiagramModal()" class="p-2 rounded-lg bg-slate-900 hover:bg-red-500/20 hover:text-red-400 text-slate-300 transition-colors" title="Cerrar modal (Esc)">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Canvas Zoom & Pan Container -->
+    <div class="flex-1 w-full relative diagram-canvas-container" id="modal-canvas">
+      <div class="absolute inset-0 flex items-center justify-center p-8 pointer-events-none">
+        <img id="modal-diagram-img" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Diagrama de Arquitectura" class="diagram-image max-h-none pointer-events-auto shadow-2xl" />
+      </div>
+    </div>
+
+    <!-- Modal Footer Hint -->
+    <div class="min-h-[3rem] px-6 py-3 bg-[#0b0e17]/95 border-t border-slate-800 text-xs text-slate-300 flex items-center justify-between font-mono flex-shrink-0">
+      <span>🖱️ Arrastra para desplazar el lienzo • Rueda del ratón para zoom continuo</span>
+      <span>Presiona <kbd class="px-1.5 py-0.5 rounded bg-slate-800 border border-slate-700 text-slate-200">Esc</kbd> para cerrar</span>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

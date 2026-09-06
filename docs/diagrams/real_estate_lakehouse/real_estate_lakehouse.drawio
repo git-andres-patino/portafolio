@@ -1,0 +1,291 @@
+<mxfile host="app.diagrams.net" modified="2026-09-05T21:00:00.000Z" agent="Antigravity Senior Architecture Engine" version="24.0.0" type="device">
+  <diagram id="real_estate_lakehouse_flow" name="Invenio Real Estate Medallion Lakehouse Architecture">
+    <mxGraphModel dx="2800" dy="1700" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2800" pageHeight="1700" background="#050811" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+    <mxCell id="cell_2" value="&lt;b style='font-size: 22px; color: #ffffff;'&gt;INVENIO: REAL ESTATE MEDALLION LAKEHOUSE &amp;amp; AI ENTITY RESOLUTION&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 13px; color: #94a3b8;'&gt;Ingeniería de Datos Moderna • Ingesta Multi-Portal • Bronze &amp;rarr; Silver &amp;rarr; Gold • DuckDB &amp;amp; Apache Parquet • Anti-Chaining Graph Clustering • Arbitraje de Mercado&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#1e293b;strokeWidth=2;align=left;spacingLeft=25;" vertex="1" parent="1">
+      <mxGeometry x="20" y="20" width="2540" height="70" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#334155;strokeWidth=1;" vertex="1" parent="1">
+      <mxGeometry x="20" y="100" width="2540" height="100" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_4" value="&lt;b style='color: #38bdf8; font-size: 13px;'&gt;STACK TECNOLÓGICO DE PRODUCCIÓN&lt;/b&gt;&lt;br/&gt;&lt;span style='color: #94a3b8; font-size: 11px;'&gt;Infraestructura del Lakehouse Medallion&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="cell_3">
+      <mxGeometry x="15" y="15" width="220" height="70" as="geometry" />
+    </mxCell>
+    
+        <mxCell id="cell_5" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;Python 3.12&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Core ETL &amp; Graph Clustering&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="240" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_6" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3ClinearGradient%20id%3D%22python-original-a%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%2270.252%22%20y1%3D%221237.476%22%20x2%3D%22170.659%22%20y2%3D%221151.089%22%20gradientTransform%3D%22matrix%28.563%200%200%20-.568%20-29.215%20707.817%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%235A9FD4%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23306998%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22python-original-b%22%20gradientUnits%3D%22userSpaceOnUse%22%20x1%3D%22209.474%22%20y1%3D%221098.811%22%20x2%3D%22173.62%22%20y2%3D%221149.537%22%20gradientTransform%3D%22matrix%28.563%200%200%20-.568%20-29.215%20707.817%29%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23FFD43B%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FFE873%22/%3E%3C/linearGradient%3E%3Cpath%20fill%3D%22url%28%23python-original-a%29%22%20d%3D%22M63.391%201.988c-4.222.02-8.252.379-11.8%201.007-10.45%201.846-12.346%205.71-12.346%2012.837v9.411h24.693v3.137H29.977c-7.176%200-13.46%204.313-15.426%2012.521-2.268%209.405-2.368%2015.275%200%2025.096%201.755%207.311%205.947%2012.519%2013.124%2012.519h8.491V67.234c0-8.151%207.051-15.34%2015.426-15.34h24.665c6.866%200%2012.346-5.654%2012.346-12.548V15.833c0-6.693-5.646-11.72-12.346-12.837-4.244-.706-8.645-1.027-12.866-1.008zM50.037%209.557c2.55%200%204.634%202.117%204.634%204.721%200%202.593-2.083%204.69-4.634%204.69-2.56%200-4.633-2.097-4.633-4.69-.001-2.604%202.073-4.721%204.633-4.721z%22%20transform%3D%22translate%280%2010.26%29%22/%3E%3Cpath%20fill%3D%22url%28%23python-original-b%29%22%20d%3D%22M91.682%2028.38v10.966c0%208.5-7.208%2015.655-15.426%2015.655H51.591c-6.756%200-12.346%205.783-12.346%2012.549v23.515c0%206.691%205.818%2010.628%2012.346%2012.547%207.816%202.297%2015.312%202.713%2024.665%200%206.216-1.801%2012.346-5.423%2012.346-12.547v-9.412H63.938v-3.138h37.012c7.176%200%209.852-5.005%2012.348-12.519%202.578-7.735%202.467-15.174%200-25.096-1.774-7.145-5.161-12.521-12.348-12.521h-9.268zM77.809%2087.927c2.561%200%204.634%202.097%204.634%204.692%200%202.602-2.074%204.719-4.634%204.719-2.55%200-4.633-2.117-4.633-4.719%200-2.595%202.083-4.692%204.633-4.692z%22%20transform%3D%22translate%280%2010.26%29%22/%3E%3CradialGradient%20id%3D%22python-original-c%22%20cx%3D%221825.678%22%20cy%3D%22444.45%22%20r%3D%2226.743%22%20gradientTransform%3D%22matrix%280%20-.24%20-1.055%200%20532.979%20557.576%29%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23B8B8B8%22%20stop-opacity%3D%22.498%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%237F7F7F%22%20stop-opacity%3D%220%22/%3E%3C/radialGradient%3E%3Cpath%20opacity%3D%22.444%22%20fill%3D%22url%28%23python-original-c%29%22%20d%3D%22M97.309%20119.597c0%203.543-14.816%206.416-33.091%206.416-18.276%200-33.092-2.873-33.092-6.416%200-3.544%2014.815-6.417%2033.092-6.417%2018.275%200%2033.091%202.872%2033.091%206.417z%22/%3E%3C/svg%3E%0A;" vertex="1" parent="cell_5">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_7" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;DuckDB 1.5&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Embedded Columnar OLAP Engine&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="565" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_8" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cpath%20fill%3D%22%23000000%22%20d%3D%22M64%20128C28.6%20128%200%2099.4%200%2064S28.6%200%2064%200s64%2028.6%2064%2064-28.6%2064-64%2064Z%22/%3E%3Cpath%20fill%3D%22%23fff100%22%20d%3D%22M98.2%2054.5H85.6v18.9h12.6c5.2%200%209.5-4.3%209.5-9.5s-4.3-9.4-9.5-9.4ZM24.2%2064c0%2014.6%2011.9%2026.5%2026.5%2026.5S77.2%2078.6%2077.2%2064%2065.3%2037.5%2050.7%2037.5%2024.2%2049.4%2024.2%2064Z%22%20class%3D%22st0%22/%3E%3C/svg%3E%0A;" vertex="1" parent="cell_7">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_9" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;Apache Parquet&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Columnar Storage &amp; Open Lakehouse&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="890" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_10" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22100%22%20height%3D%22100%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22grad_apache-parquet%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ea580c%22%20/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c2410c%22%20/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22url%28%23grad_apache-parquet%29%22%20/%3E%0A%20%20%3C%21--%20Inner%20badge%20ring%20--%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2242%22%20r%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%23fb923c%22%20stroke-width%3D%222.5%22%20opacity%3D%220.6%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2242%22%20r%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%220.8%22%20/%3E%0A%20%20%3C%21--%20Initials%20--%3E%0A%20%20%3Ctext%20x%3D%2250%22%20y%3D%2249%22%20fill%3D%22%23ffffff%22%20font-size%3D%2218%22%20font-weight%3D%22900%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%221%22%3EAP%3C/text%3E%0A%20%20%3C%21--%20Technology%20name%20--%3E%0A%20%20%3Ctext%20x%3D%2250%22%20y%3D%2288%22%20fill%3D%22%23ffffff%22%20font-size%3D%2210%22%20font-weight%3D%22bold%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%220.5%22%3EAPACHE%20PARQU%3C/text%3E%0A%3C/svg%3E;" vertex="1" parent="cell_9">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_11" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;FastEmbed (ONNX)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;BGE Semantic Embeddings (384-d)&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="1215" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_12" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22100%22%20height%3D%22100%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22grad_fastembed%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ea580c%22%20/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23c2410c%22%20/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22100%22%20height%3D%22100%22%20rx%3D%2222%22%20fill%3D%22url%28%23grad_fastembed%29%22%20/%3E%0A%20%20%3C%21--%20Inner%20badge%20ring%20--%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2242%22%20r%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22%23fb923c%22%20stroke-width%3D%222.5%22%20opacity%3D%220.6%22%20/%3E%0A%20%20%3Ccircle%20cx%3D%2250%22%20cy%3D%2242%22%20r%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%221.5%22%20opacity%3D%220.8%22%20/%3E%0A%20%20%3C%21--%20Initials%20--%3E%0A%20%20%3Ctext%20x%3D%2250%22%20y%3D%2249%22%20fill%3D%22%23ffffff%22%20font-size%3D%2218%22%20font-weight%3D%22900%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%221%22%3EF%3C/text%3E%0A%20%20%3C%21--%20Technology%20name%20--%3E%0A%20%20%3Ctext%20x%3D%2250%22%20y%3D%2288%22%20fill%3D%22%23ffffff%22%20font-size%3D%2210%22%20font-weight%3D%22bold%22%20font-family%3D%22system-ui%2C%20-apple-system%2C%20sans-serif%22%20text-anchor%3D%22middle%22%20letter-spacing%3D%220.5%22%3EFASTEMBED%3C/text%3E%0A%3C/svg%3E;" vertex="1" parent="cell_11">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_13" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;Pydantic v2&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Strict Schema Enforcement &amp; DLQ&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="1540" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_14" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Ctitle%3EPydantic%3C/title%3E%3Cpath%20d%3D%22m23.826%2017.316-4.23-5.866-6.847-9.496c-.348-.48-1.151-.48-1.497%200l-6.845%209.494-4.233%205.868a.925.925%200%200%200%20.46%201.417l11.078%203.626h.002a.92.92%200%200%200%20.572%200h.002l11.077-3.626c.28-.092.5-.31.59-.592a.916.916%200%200%200-.13-.825h.002ZM12.001%204.07l4.44%206.158-4.152-1.36c-.032-.01-.066-.008-.098-.016a.8.8%200%200%200-.096-.016c-.032-.004-.062-.016-.094-.016s-.062.012-.094.016a.74.74%200%200%200-.096.016c-.032.006-.066.006-.096.016L7.59%2010.221l-.026.008%204.44-6.158h-.002Zm-6.273%208.7%204.834-1.583.516-.168v9.19L2.41%2017.372l3.317-4.6Zm7.197%207.437V11.02l5.35%201.752%203.316%204.598-8.666%202.838Z%22/%3E%3C/svg%3E;" vertex="1" parent="cell_13">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_15" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;Pandas 3.0&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Vectorized Feature Engineering&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="1865" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_16" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cpath%20fill%3D%22%23130754%22%20d%3D%22M46.236%207.567h13.99v29.047h-13.99Zm0%2059.668h13.99V96.28h-13.99Z%22/%3E%3Cpath%20fill%3D%22%23ffca00%22%20d%3D%22M46.236%2045.092h13.99v13.705h-13.99Z%22/%3E%3Cpath%20fill%3D%22%23130754%22%20d%3D%22M23.763%2031.446h13.989V128h-13.99ZM68.245%2091.2h13.99v29.046h-13.99Zm0-59.72h13.99v29.047h-13.99Z%22/%3E%3Cpath%20fill%3D%22%23e70488%22%20d%3D%22M68.245%2069.011h13.99v13.705h-13.99Z%22/%3E%3Cpath%20fill%3D%22%23130754%22%20d%3D%22M90.248%200h13.99v96.554h-13.99Z%22/%3E%3C/svg%3E%0A;" vertex="1" parent="cell_15">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_17" value="&lt;div style='text-align: left; padding-left: 50px;'&gt;&lt;b style='font-size: 13px; color: #f8fafc;'&gt;Docker&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #94a3b8;'&gt;Reproducible Lakehouse Container&lt;/span&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0f172a;strokeColor=#475569;strokeWidth=1;" vertex="1" parent="cell_3">
+          <mxGeometry x="2190" y="15" width="310" height="70" as="geometry" />
+        </mxCell>
+        
+            <mxCell id="cell_18" value="" style="shape=image;html=1;verticalAlign=middle;imageAspect=1;aspect=fixed;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%233A4D54%22%20d%3D%22M73.8%2050.8h11.3v11.5h5.7c2.6%200%205.3-.5%207.8-1.3%201.2-.4%202.6-1%203.8-1.7-1.6-2.1-2.4-4.7-2.6-7.3-.3-3.5.4-8.1%202.8-10.8l1.2-1.4%201.4%201.1c3.6%202.9%206.5%206.8%207.1%2011.4%204.3-1.3%209.3-1%2013.1%201.2l1.5.9-.8%201.6c-3.2%206.2-9.9%208.2-16.4%207.8-9.8%2024.3-31%2035.8-56.8%2035.8-13.3%200-25.5-5-32.5-16.8l-.1-.2-1-2.1c-2.4-5.2-3.1-10.9-2.6-16.6l.2-1.7h9.6V50.8h11.3V39.6h22.5V28.3h13.5v22.5z%22/%3E%3Cpath%20fill%3D%22%2300AADA%22%20d%3D%22M110.4%2055.1c.8-5.9-3.6-10.5-6.4-12.7-3.1%203.6-3.6%2013.2%201.3%2017.2-2.8%202.4-8.5%204.7-14.5%204.7H18.6c-.6%206.2.5%2011.9%203%2016.8l.8%201.5c.5.9%201.1%201.7%201.7%202.6%203%20.2%205.7.3%208.2.2%204.9-.1%208.9-.7%2012-1.7.5-.2.9.1%201.1.5.2.5-.1.9-.5%201.1-.4.1-.8.3-1.3.4-2.4.7-5%201.1-8.3%201.3h-.6c-1.3.1-2.7.1-4.2.1-1.6%200-3.1%200-4.9-.1%206%206.8%2015.4%2010.8%2027.2%2010.8%2025%200%2046.2-11.1%2055.5-35.9%206.7.7%2013.1-1%2016-6.7-4.5-2.7-10.5-1.8-13.9-.1z%22/%3E%3Cpath%20fill%3D%22%2328B8EB%22%20d%3D%22M110.4%2055.1c.8-5.9-3.6-10.5-6.4-12.7-3.1%203.6-3.6%2013.2%201.3%2017.2-2.8%202.4-8.5%204.7-14.5%204.7h-68c-.3%209.5%203.2%2016.7%209.5%2021%204.9-.1%208.9-.7%2012-1.7.5-.2.9.1%201.1.5.2.5-.1.9-.5%201.1-.4.1-.8.3-1.3.4-2.4.7-5.2%201.2-8.5%201.4l-.1-.1c8.5%204.4%2020.8%204.3%2035-1.1%2015.8-6.1%2030.6-17.7%2040.9-30.9-.2.1-.4.1-.5.2z%22/%3E%3Cpath%20fill%3D%22%23028BB8%22%20d%3D%22M18.7%2071.8c.4%203.3%201.4%206.4%202.9%209.3l.8%201.5c.5.9%201.1%201.7%201.7%202.6%203%20.2%205.7.3%208.2.2%204.9-.1%208.9-.7%2012-1.7.5-.2.9.1%201.1.5.2.5-.1.9-.5%201.1-.4.1-.8.3-1.3.4-2.4.7-5.2%201.2-8.5%201.4h-.4c-1.3.1-2.7.1-4.1.1-1.6%200-3.2%200-4.9-.1%206%206.8%2015.5%2010.8%2027.3%2010.8%2021.4%200%2040-8.1%2050.8-26H18.7v-.1z%22/%3E%3Cpath%20fill%3D%22%23019BC6%22%20d%3D%22M23.5%2071.8c1.3%205.8%204.3%2010.4%208.8%2013.5%204.9-.1%208.9-.7%2012-1.7.5-.2.9.1%201.1.5.2.5-.1.9-.5%201.1-.4.1-.8.3-1.3.4-2.4.7-5.2%201.2-8.6%201.4%208.5%204.4%2020.8%204.3%2034.9-1.1%208.5-3.3%2016.8-8.2%2024.2-14.1H23.5z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2300ACD3%22%20d%3D%22M28.4%2052.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm3-12h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2323C2EE%22%20d%3D%22M39.6%2052.7h9.8v9.8h-9.8v-9.8zm.9.8h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2300ACD3%22%20d%3D%22M50.9%2052.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2323C2EE%22%20d%3D%22M50.9%2041.5h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm3.1%2010.4H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2300ACD3%22%20d%3D%22M62.2%2041.5H72v9.8h-9.8v-9.8zm.8.8h.8v8.1H63v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2323C2EE%22%20d%3D%22M62.2%2030.2H72V40h-9.8v-9.8zm.8.8h.8v8.1H63V31zm1.5%200h.8v8.1h-.8V31zm1.4%200h.8v8.1h-.8V31zm1.5%200h.8v8.1h-.8V31zm1.5%200h.8v8.1h-.8V31zm1.5%200h.8v8.1h-.8V31z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%2300ACD3%22%20d%3D%22M73.5%2052.7h9.8v9.8h-9.8v-9.8zm.8.8h.8v8.1h-.8v-8.1zm1.4%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1zm1.5%200h.8v8.1h-.8v-8.1z%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%23D4EEF1%22%20d%3D%22M48.8%2078.3c1.5%200%202.7%201.2%202.7%202.7%200%201.5-1.2%202.7-2.7%202.7-1.5%200-2.7-1.2-2.7-2.7%200-1.5%201.2-2.7%202.7-2.7%22/%3E%3Cpath%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%20fill%3D%22%233A4D54%22%20d%3D%22M48.8%2079.1c.2%200%20.5%200%20.7.1-.2.1-.4.4-.4.7%200%20.4.4.8.8.8.3%200%20.6-.2.7-.4.1.2.1.5.1.7%200%201.1-.9%201.9-1.9%201.9-1.1%200-1.9-.9-1.9-1.9%200-1%20.8-1.9%201.9-1.9M1.1%2072.8h125.4c-2.7-.7-8.6-1.6-7.7-5.2-5%205.7-16.9%204-20%201.2-3.4%204.9-23%203-24.3-.8-4.2%205-17.3%205-21.5%200-1.4%203.8-21%205.7-24.3.8-3%202.8-15%204.5-20-1.2%201.1%203.5-4.9%204.5-7.6%205.2%22/%3E%3Cpath%20fill%3D%22%23BFDBE0%22%20d%3D%22M56%2097.8c-6.7-3.2-10.3-7.5-12.4-12.2-2.5.7-5.5%201.2-8.9%201.4-1.3.1-2.7.1-4.1.1-1.7%200-3.4%200-5.2-.1%206%206%2013.6%2010.7%2027.5%2010.8H56z%22/%3E%3Cpath%20fill%3D%22%23D4EEF1%22%20d%3D%22M46.1%2089.9c-.9-1.3-1.8-2.8-2.5-4.3-2.5.7-5.5%201.2-8.9%201.4%202.3%201.2%205.7%202.4%2011.4%202.9z%22/%3E%3C/svg%3E;" vertex="1" parent="cell_17">
+              <mxGeometry x="10" y="15" width="40" height="40" as="geometry" />
+            </mxCell>
+            
+        <mxCell id="cell_19" value="&lt;b style='font-size: 13px; color: #ffffff;'&gt;1. INGESTA MULTI-PORTAL &amp; FUENTES DE DATOS&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;Fincaraiz • Metrocuadrado • Properati • Ciencuadras&lt;/span&gt;" style="swimlane;html=1;startSize=55;rounded=1;arcSize=4;fillColor=#0b1120;strokeColor=#3b82f6;strokeWidth=2;swimlaneFillColor=#0b1120;swimlaneLineColor=#3b82f6;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="20" y="215" width="480" height="790" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_20" value="&lt;b style='font-size: 13px; color: #ffffff;'&gt;2. CAPA BRONZE (RAW STORAGE &amp; CONTRATOS)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;Pydantic v2 • DuckDB Columnar • Apache Parquet • DLQ&lt;/span&gt;" style="swimlane;html=1;startSize=55;rounded=1;arcSize=4;fillColor=#0b1120;strokeColor=#f59e0b;strokeWidth=2;swimlaneFillColor=#0b1120;swimlaneLineColor=#f59e0b;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="528" y="215" width="480" height="790" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_21" value="&lt;b style='font-size: 13px; color: #ffffff;'&gt;3. CAPA SILVER (ENRIQUECIMIENTO &amp; BLOCKING)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;Normalizador 19 Barrios • Bounds Check • Candidate Blocking O(N)&lt;/span&gt;" style="swimlane;html=1;startSize=55;rounded=1;arcSize=4;fillColor=#0b1120;strokeColor=#06b6d4;strokeWidth=2;swimlaneFillColor=#0b1120;swimlaneLineColor=#06b6d4;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1036" y="215" width="480" height="790" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_22" value="&lt;b style='font-size: 13px; color: #ffffff;'&gt;4. CAPA SILVER AI (ENTITY RESOLUTION)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;FastEmbed ONNX 384-d • Scorer Multimodal • Anti-Chaining Graph&lt;/span&gt;" style="swimlane;html=1;startSize=55;rounded=1;arcSize=4;fillColor=#0b1120;strokeColor=#8b5cf6;strokeWidth=2;swimlaneFillColor=#0b1120;swimlaneLineColor=#8b5cf6;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1544" y="215" width="480" height="790" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_23" value="&lt;b style='font-size: 13px; color: #ffffff;'&gt;5. CAPA GOLD (MARTS ANALÍTICOS &amp; ARBITRAJE)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;Medianas Reales • 16 Deals • Arbitraje Cross-Portal • CI/CD Gate&lt;/span&gt;" style="swimlane;html=1;startSize=55;rounded=1;arcSize=4;fillColor=#0b1120;strokeColor=#10b981;strokeWidth=2;swimlaneFillColor=#0b1120;swimlaneLineColor=#10b981;fontColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="2052" y="215" width="480" height="790" as="geometry" />
+        </mxCell>
+        
+    <mxCell id="cell_24" value="&lt;b style='color: #60a5fa;'&gt;🌐 1.1 Portales Inmobiliarios de Scraping&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• &lt;b&gt;Fincaraiz:&lt;/b&gt; Coordenadas GPS exactas, barrio, precio COP&lt;br/&gt;• &lt;b&gt;Metrocuadrado:&lt;/b&gt; Título estructurado con barrio, m²&lt;br/&gt;• &lt;b&gt;Properati &amp;amp; Ciencuadras:&lt;/b&gt; Cobertura metropolitana Sabaneta&lt;br/&gt;• 120 publicaciones crudas con disparidades de formato y atributos&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#3b82f6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_19">
+      <mxGeometry x="25" y="70" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_25" value="&lt;b style='color: #60a5fa;'&gt;⚡ 1.2 Extractor Asíncrono Multi-Fuente&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Micro-scrapers independientes con manejo aislado de fallos&lt;br/&gt;• Tolerancia a caídas o bloqueos de portales individuales&lt;br/&gt;• Ingesta asíncrona no bloqueante y persistencia en &lt;code&gt;data/raw/&lt;/code&gt;&lt;br/&gt;• Trazabilidad de origen y metadata de extracción&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#3b82f6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_19">
+      <mxGeometry x="25" y="225" width="430" height="110" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_26" value="&lt;b style='color: #60a5fa;'&gt;📦 1.3 Archivo Lote Crudo Sabaneta&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• &lt;code&gt;sabaneta_muestra_combinada.json&lt;/code&gt; (120 anuncios crudos)&lt;br/&gt;• Disparidades de precios, textos libres y geolocalización parcial&lt;br/&gt;• Desacoplamiento total: Ingesta de Fuentes vs Pipeline OLAP&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#3b82f6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_19">
+      <mxGeometry x="25" y="375" width="430" height="110" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_27" value="&lt;b style='color: #fbbf24;'&gt;🎯 1.4 Diagnóstico de Sesgo de Mercado&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• &lt;b&gt;Sobreconteo Crítico:&lt;/b&gt; 43.3% de publicaciones son duplicadas&lt;br/&gt;• &lt;b&gt;Distorsión de Precios:&lt;/b&gt; Medianas artificialmente sesgadas&lt;br/&gt;• &lt;b&gt;Oportunidades de Arbitraje:&lt;/b&gt; Mismo inmueble con distinto precio&lt;br/&gt;• Necesidad de deduplicación determinista asistida por IA&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#f59e0b;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_19">
+      <mxGeometry x="25" y="525" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_28" value="&lt;b style='color: #fbbf24;'&gt;📋 2.1 Contrato Estricto Pydantic v2&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Modelo: &lt;b&gt;BronzeListingInput&lt;/b&gt; con validadores de tipos estrictos&lt;br/&gt;• Parsing numérico sanitizado de precios y áreas en metros cuadrados&lt;br/&gt;• Clave primaria hash SHA-256 inmutable (&lt;code&gt;listing_id&lt;/code&gt;)&lt;br/&gt;• 0% pérdida de datos y tolerancia a fallos por diseño&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#f59e0b;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_20">
+      <mxGeometry x="25" y="70" width="430" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_29" value="&lt;b&gt;¿Esquema Válido?&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;120 / 120 Válidos (0% Error)&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#78350f;strokeColor=#f59e0b;strokeWidth=2;fontColor=#ffffff;" vertex="1" parent="cell_20">
+      <mxGeometry x="130" y="230" width="220" height="90" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_30" value="&lt;b style='color: #fbbf24;'&gt;🦆 2.2 DuckDB Bronze Storage (Columnar)&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Tabla persistente: &lt;code&gt;bronze_raw_listings&lt;/code&gt;&lt;br/&gt;• Inserción idempotente: &lt;code&gt;INSERT OR REPLACE&lt;/code&gt;&lt;br/&gt;• Tipado nativo optimizado: VARCHAR, DOUBLE, TIMESTAMP&lt;br/&gt;• Cero duplicación de filas en re-ejecución del pipeline&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#1e293b;strokeColor=#f59e0b;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_20">
+      <mxGeometry x="25" y="360" width="430" height="125" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_31" value="&lt;b style='color: #fbbf24;'&gt;📦 2.3 Exportación Apache Parquet Bronze&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Archivo: &lt;code&gt;bronze_raw_listings.parquet&lt;/code&gt;&lt;br/&gt;• Compresión columnar Snappy nativa en DuckDB&lt;br/&gt;• Formato abierto para interoperabilidad con Polars, Spark y Trino&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#f59e0b;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_20">
+      <mxGeometry x="25" y="525" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_32" value="&lt;b style='color: #22d3ee;'&gt;📍 3.1 Normalizador Geoespacial de Barrios&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Módulo: &lt;code&gt;lakehouse.silver.enricher&lt;/code&gt;&lt;br/&gt;• Diccionario semántico de 19 barrios en Sabaneta&lt;br/&gt;• Regex insensible a tildes (Cañaveralejo, San Isidro, Las Lomitas)&lt;br/&gt;• Fallback estructurado y trazable a 'Sabaneta Centro'&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#06b6d4;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_21">
+      <mxGeometry x="25" y="70" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_33" value="&lt;b style='color: #22d3ee;'&gt;🧹 3.2 Data Quality &amp;amp; Bounds Filtering&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Supresión de clichés de marketing y ruido en títulos&lt;br/&gt;• Bounds Check: $50M COP ≤ precio ≤ $2.000M COP&lt;br/&gt;• Área Check: 10 m² ≤ área ≤ 1.000 m²&lt;br/&gt;• Cálculo derivado de variable analítica &lt;b&gt;precio_por_m²&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#06b6d4;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_21">
+      <mxGeometry x="25" y="225" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_34" value="&lt;b style='color: #22d3ee;'&gt;⚡ 3.3 Candidate Blocking Estratificado O(N)&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Evita la explosión combinatoria cuadrática O(N²)&lt;br/&gt;• Poda matemática: &lt;b&gt;1.400.000 pares &amp;rarr; &amp;lt;150 candidatos&lt;/b&gt;&lt;br/&gt;• Reducción del espacio de comparación en un &lt;b&gt;99.98%&lt;/b&gt;&lt;br/&gt;• Aislamiento por buckets para procesamiento en milisegundos&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#06b6d4;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_21">
+      <mxGeometry x="25" y="380" width="430" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_35" value="&lt;b style='color: #22d3ee;'&gt;🌍 3.4 Geodésica Haversine &amp;amp; Buckets de Área&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• &lt;b&gt;Con GPS:&lt;/b&gt; Grid espacial + Distancia Haversine ≤ 120 metros&lt;br/&gt;• &lt;b&gt;Sin GPS:&lt;/b&gt; Coincidencia de barrio + Bucket de área (±7%)&lt;br/&gt;• Fórmula geodésica esférica: d = 2R · arcsin(√(sin²(Δφ/2) + ...))&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#06b6d4;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_21">
+      <mxGeometry x="25" y="535" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_36" value="&lt;b style='color: #c084fc;'&gt;🧠 4.1 FastEmbed ONNX (Inferencia Vectorial)&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Modelo: &lt;b&gt;BAAI/bge-small-en-v1.5&lt;/b&gt; (384 dimensiones)&lt;br/&gt;• Inferencia en CPU ultrarrápida (&amp;lt;0.5 seg) sin dependencia de GPU&lt;br/&gt;• Micro-batching seguro (&lt;code&gt;batch_size=32&lt;/code&gt;, consumo &amp;lt; 100 MB RAM)&lt;br/&gt;• Normalización L2 para similitud coseno directa en DuckDB&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#8b5cf6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_22">
+      <mxGeometry x="25" y="70" width="430" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_37" value="&lt;b style='color: #c084fc;'&gt;⚖️ 4.2 Scorer Compuesto Multimodal&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Fórmula: &lt;b&gt;S = 0.45·S_text + 0.35·S_area + 0.20·S_geo&lt;/b&gt;&lt;br/&gt;• &lt;b&gt;Regla General:&lt;/b&gt; Score ≥ 0.80 &amp;amp; ΔÁrea ≤ 7% &amp;amp; SimCos ≥ 0.70&lt;br/&gt;• &lt;b&gt;Regla GPS Corto:&lt;/b&gt; Dist ≤ 60m &amp;amp; ΔÁrea ≤ 4% &amp;rarr; Match Directo&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#8b5cf6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_22">
+      <mxGeometry x="25" y="230" width="430" height="110" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_38" value="&lt;b&gt;¿Match &amp;amp; Diámetro OK?&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 10px; color: #cbd5e1;'&gt;ΔÁrea Cluster ≤ 7% (Anti-Chaining)&lt;/span&gt;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#4c1d95;strokeColor=#a855f7;strokeWidth=2;fontColor=#ffffff;" vertex="1" parent="cell_22">
+      <mxGeometry x="115" y="375" width="250" height="95" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_39" value="&lt;b style='color: #c084fc;'&gt;🧩 4.3 Disjoint-Set &amp;amp; 83 Golden Records&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Union-Find con compresión de caminos y unión por rango (O(α(N)))&lt;br/&gt;• &lt;b&gt;Guardia Anti-Chaining:&lt;/b&gt; Previene encadenamiento transitivo espurio&lt;br/&gt;• Identificador inmutable: &lt;code&gt;canonical_property_id&lt;/code&gt; (&lt;code&gt;PROP-XXXXXXXXXX&lt;/code&gt;)&lt;br/&gt;• &lt;b&gt;83 Inmuebles Únicos Canónicos&lt;/b&gt; (43.3% redundancia depurada)&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#1e293b;strokeColor=#8b5cf6;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_22">
+      <mxGeometry x="25" y="505" width="430" height="135" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_40" value="&lt;b style='color: #34d399;'&gt;📊 5.1 Mart: Precios Reales por Barrio&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Tabla: &lt;code&gt;mart_market_prices_by_neighborhood&lt;/code&gt;&lt;br/&gt;• Calculado &lt;b&gt;exclusivamente&lt;/b&gt; sobre los 83 Golden Records&lt;br/&gt;• Mediana real de precio/m², Percentil 25, P75 e IQR&lt;br/&gt;• Erradicación total del sesgo estadístico por sobreconteo&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#10b981;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_23">
+      <mxGeometry x="25" y="70" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_41" value="&lt;b style='color: #34d399;'&gt;🏷️ 5.2 Mart: 16 Oportunidades Subvaloradas&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Tabla: &lt;code&gt;mart_undervalued_deals&lt;/code&gt;&lt;br/&gt;• Detección de inmuebles con &lt;b&gt;≥ 20% de descuento&lt;/b&gt; vs mediana&lt;br/&gt;• Filtro de representatividad estadística (n ≥ 3 por barrio)&lt;br/&gt;• Ranking publicado en &lt;code&gt;reports/undervalued_deals.md&lt;/code&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#10b981;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_23">
+      <mxGeometry x="25" y="225" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_42" value="&lt;b style='color: #34d399;'&gt;💰 5.3 Mart: Arbitraje Cross-Portal&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Tabla: &lt;code&gt;mart_cross_portal_arbitrage&lt;/code&gt;&lt;br/&gt;• &lt;b&gt;4 propiedades con brecha&lt;/b&gt; publicadas en múltiples portales&lt;br/&gt;• Ahorro récord verificado: &lt;b&gt;$210.000.000 COP (28.0% spread)&lt;/b&gt;&lt;br/&gt;• Identificación analítica del portal más barato vs más costoso&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#10b981;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_23">
+      <mxGeometry x="25" y="380" width="430" height="120" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_43" value="&lt;b style='color: #38bdf8;'&gt;🚀 5.4 CI/CD Quality Gate &amp;amp; Telemetría&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 11px; line-height: 1.4;'&gt;• Script: &lt;b&gt;lakehouse/ci_gate_check.py&lt;/b&gt; en GitHub Actions&lt;br/&gt;• Latencia E2E Lakehouse: &lt;b&gt;0.99 segundos&lt;/b&gt; (Ultra-rápido en DuckDB)&lt;br/&gt;• Suite de Pruebas: &lt;b&gt;13/13 PyTest Tests Passed&lt;/b&gt; (100% verde)&lt;br/&gt;• Reportes automáticos: &lt;code&gt;execution_summary.json&lt;/code&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1e293b;strokeColor=#38bdf8;strokeWidth=1.5;fontColor=#f8fafc;" vertex="1" parent="cell_23">
+      <mxGeometry x="25" y="535" width="430" height="115" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_44" value="&lt;b style='font-size: 14px; color: #ffffff;'&gt;🚨 GOBERNANZA DE DATOS, AUDITORÍA, CONTINGENCIA &amp;amp; DEAD LETTER QUEUE (DLQ)&lt;/b&gt;&lt;br/&gt;&lt;span style='font-size: 11px; color: #fecaca;'&gt;Monitoreo de contratos, aislamiento de fallos, guardia anti-chaining y quality gates de CI/CD&lt;/span&gt;" style="swimlane;html=1;startSize=40;rounded=1;fillColor=#450a0a;strokeColor=#dc2626;strokeWidth=2;swimlaneFillColor=#180505;swimlaneLineColor=#dc2626;fontColor=#ffffff;" vertex="1" parent="1">
+      <mxGeometry x="20" y="1035" width="2540" height="190" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_45" value="&lt;b style='color: #f87171;'&gt;⚠️ Dead Letter Queue (DLQ) Bronze&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;span style='font-size: 11px; color: #cbd5e1;'&gt;Persistencia de tuplas corruptas en &lt;code&gt;reports/bronze_dead_letter_queue.json&lt;/code&gt; con traza completa de Pydantic v2 (0 fallos registrados).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18181b;strokeColor=#ef4444;strokeWidth=1;fontColor=#f8fafc;" vertex="1" parent="cell_44">
+      <mxGeometry x="35" y="55" width="450" height="105" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_46" value="&lt;b style='color: #f87171;'&gt;🛡️ Guardia de Diámetro Anti-Chaining&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;span style='font-size: 11px; color: #cbd5e1;'&gt;Bloqueo de agregación transitiva si ΔÁrea cluster &amp;gt; 7%. Previene la fusión artificial de inmuebles disímiles garantizando Golden Records puros.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18181b;strokeColor=#ef4444;strokeWidth=1;fontColor=#f8fafc;" vertex="1" parent="cell_44">
+      <mxGeometry x="525" y="55" width="450" height="105" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_47" value="&lt;b style='color: #f87171;'&gt;⚠️ Alerta de Calidad &amp;amp; Bounds de Mercado&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;span style='font-size: 11px; color: #cbd5e1;'&gt;Cuarentena analítica si precio &amp;notin; [$50M, $2.000M] COP o área &amp;notin; [10, 1.000] m². Protege los marts analíticos de sesgos extremos.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18181b;strokeColor=#ef4444;strokeWidth=1;fontColor=#f8fafc;" vertex="1" parent="cell_44">
+      <mxGeometry x="1015" y="55" width="450" height="105" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_48" value="&lt;b style='color: #f87171;'&gt;🚀 Automated CI/CD Regression Gate&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;span style='font-size: 11px; color: #cbd5e1;'&gt;Bloqueo de merge en GitHub Actions si tasa de redundancia depurada se degrada (&amp;lt;40% o &amp;gt;46%) o latencia E2E supera los 2.0 segundos.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#18181b;strokeColor=#ef4444;strokeWidth=1;fontColor=#f8fafc;" vertex="1" parent="cell_44">
+      <mxGeometry x="1505" y="55" width="450" height="105" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="cell_49" value="&lt;b style='color: #4ade80; font-size: 12px;'&gt;✅ Estado Verificado en Producción&lt;/b&gt;&lt;br/&gt;&lt;hr/&gt;&lt;div style='text-align: left; font-size: 10px; color: #86efac; line-height: 1.4;'&gt;• 13/13 PyTest Tests Passed (100% verde)&lt;br/&gt;• 83 Inmuebles Únicos Canónicos (43.3% redundancia)&lt;br/&gt;• $210.000.000 COP arbitraje verificado en 4 propiedades&lt;br/&gt;• 0.99s tiempo E2E • 100% Idempotente en DuckDB &amp;amp; Parquet&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#064e3b;strokeColor=#10b981;strokeWidth=2;fontColor=#ffffff;" vertex="1" parent="cell_44">
+      <mxGeometry x="1995" y="55" width="510" height="105" as="geometry" />
+    </mxCell>
+    
+        <mxCell id="cell_50" value="Scraping Multi-Canal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#38bdf8;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#38bdf8;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_24" target="cell_25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_51" value="JSON Raw Sabaneta" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#38bdf8;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#38bdf8;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_25" target="cell_26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_52" value="Detección de Sobreconteo" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#38bdf8;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#38bdf8;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_26" target="cell_27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_53" value="Ingesta por Lote" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f59e0b;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#f59e0b;spacing=4;labelPadding=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_26" target="cell_28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_54" value="Validación de Esquema" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f59e0b;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#f59e0b;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_28" target="cell_29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_55" value="120 Registros Válidos" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_29" target="cell_30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_56" value="Exportación Snappy" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f59e0b;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#f59e0b;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_30" target="cell_31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_57" value="Fallo Esquema (DLQ)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#ef4444;spacing=4;labelPadding=4;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_29" target="cell_45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_58" value="Lectura Bronze DuckDB" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#06b6d4;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#06b6d4;spacing=4;labelPadding=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_30" target="cell_32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_59" value="Barrios Estandarizados" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#06b6d4;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#06b6d4;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_32" target="cell_33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_60" value="Filtros de Calidad" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#06b6d4;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#06b6d4;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_33" target="cell_34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_61" value="Poda O(N) de Pares" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#06b6d4;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#06b6d4;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_34" target="cell_35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_62" value="Pares Candidatos (&lt;150)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a855f7;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#a855f7;spacing=4;labelPadding=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_34" target="cell_36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_63" value="Embeddings 384-d" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a855f7;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#a855f7;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_36" target="cell_37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_64" value="Scoring Multimodal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#a855f7;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#a855f7;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_37" target="cell_38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_65" value="Cluster Aprobado" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_38" target="cell_39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_66" value="ΔÁrea &gt; 7% (Falso Cluster)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#ef4444;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#ef4444;spacing=4;labelPadding=4;dashed=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_38" target="cell_46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_67" value="83 Golden Records" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_39" target="cell_40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_68" value="Medianas Reales" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_40" target="cell_41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_69" value="16 Ofertas Subvaloradas" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_41" target="cell_42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_70" value="Arbitraje Identificado" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#10b981;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#10b981;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_42" target="cell_43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="cell_71" value="Quality Gate Check" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#38bdf8;strokeWidth=2;fontColor=#f8fafc;fontSize=11;fontStyle=1;labelBackgroundColor=#0f172a;labelBorderColor=#38bdf8;spacing=4;labelPadding=4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="cell_43" target="cell_48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #07090e;
+  --bg-surface: #0e131f;
+  --bg-surface-elevated: #141b2d;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --accent-sky: #38bdf8;
+  --accent-emerald: #34d399;
+  --accent-amber: #fbbf24;
+}
+
+body {
+  font-family: 'Albert Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+code, pre, .font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Strict SVG sizing rules to prevent layout shifts */
+svg {
+  max-width: 100%;
+  max-height: 100%;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Structural Panels (Clean, Non-AI Slop) */
+.editorial-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1rem;
+}
+
+.editorial-panel-elevated {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-strong);
+}
+
+/* High-Contrast Interactive Buttons (WCAG AA Compliant: 5.6:1 on white) */
+.btn-action-primary {
+  background-color: #0369a1;
+  color: #ffffff;
+  border: 1px solid #0284c7;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-action-primary:hover {
+  background-color: #075985;
+  border-color: #0369a1;
+}
+
+.btn-action-secondary {
+  background-color: #111726;
+  color: #f1f5f9;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-action-secondary:hover {
+  background-color: #1a2236;
+  border-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #07090e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Diagram Workbench Canvas */
+.diagram-canvas-container {
+  overflow: hidden;
+  cursor: grab;
+  user-select: none;
+  background: #050811;
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.1) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+.diagram-canvas-container:active {
+  cursor: grabbing;
+}
+
+.diagram-image {
+  transform-origin: 0 0;
+  transition: transform 0.05s ease-out;
+  max-width: none;
+}
+
+/* Toast Notifications */
+.toast-slide-up {
+  animation: toastSlideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes toastSlideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 15px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
