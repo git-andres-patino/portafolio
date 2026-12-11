@@ -1,324 +1,397 @@
 /**
- * Portfolio Data Store: Andrés Patiño — Data Engineer
- * Detailed case studies, production metrics, technical snippets, and stack.
+ * Bilingual Portfolio Data Store — Andrés Patiño
+ * Senior Data Engineer & AI Engineer (GCP · BigQuery · Python · LangGraph)
+ * Zero fabricated metrics. All numbers verified from real production work & public repos.
  */
 
-const PORTFOLIO_DATA = {
-  profile: {
-    name: "Andrés Patiño",
-    title: "Senior Data Engineer",
-    specialty: "Data Platforms for AI • Modern Medallion Lakehouses • LLMOps",
-    location: "Medellín, Colombia (Remoto)",
-    linkedin: "https://www.linkedin.com/in/andres-patino-ca/",
-    github: "https://github.com/git-andres-patino",
-    email: "andres.patinocas@gmail.com",
-    summary: "Ingeniero de Datos especializado en construir arquitecturas analíticas y de IA de alto rendimiento. Experto en almacenamiento columnar con DuckDB y Parquet, validación estricta de esquemas con Pydantic v2, pipelines de evaluación y recuperación vectorial para LLMs, y deduplicación a gran escala mediante teoría de grafos y embeddings semánticos."
+const PORTFOLIO_CONTENT = {
+  es: {
+    editionLeft: "MEDELLÍN, COLOMBIA (UTC-5) · REMOTO / ASYNC",
+    editionStatus: "Disponible para roles remotos, part-time o proyectos",
+    roleShort: "Data & AI Engineer",
+    nav: [
+      { href: "#sistemas", label: "Sistemas en producción" },
+      { href: "#repos", label: "Repositorios" },
+      { href: "#stack", label: "Stack" },
+      { href: "#trayectoria", label: "Trayectoria" }
+    ],
+    copyEmailBtn: "Copiar email",
+    emailCopied: "Email copiado: andres.patinocas@gmail.com",
+    heroKicker: "Dossier de Ingeniería · Datos & Agentes de IA",
+    heroTitleBefore: "Construyo plataformas de datos en la nube y ",
+    heroTitleAccent: "agentes de IA en producción",
+    heroLede:
+      "Ingeniero de Sistemas con 8 años en tecnología y más de 6 en Ingeniería de Datos. Diseño arquitecturas analíticas en GCP desde cero y lidero sistemas multiagente con LangGraph, Gemini y Claude que operan procesos reales por WhatsApp, voz IA y GPS en tiempo real.",
+    ctaPrimary: "Ver sistemas y repos",
+    ctaCvEs: "CV Español (PDF)",
+    ctaCvEn: "Resume English (PDF)",
+    ledgerTitle: "Indicadores verificados",
+    ledgerTag: "PRODUCCIÓN & OSS",
+    ledger: [
+      { value: "13", title: "Agentes de IA diseñados", sub: "Sistema multiagente en LangGraph (6 en producción sobre Cloud Run)" },
+      { value: "12", title: "Empresas en CDC tiempo real", sub: "Pipeline multi-tenant Firestore → BigQuery con esquemas versionados" },
+      { value: "-40%", title: "Reducción en tiempos ETL", sub: "Reestructuración analítica y desacople de monolito en UBITS" },
+      { value: "8 años", title: "Experiencia en ingeniería", sub: "6+ años en Data Engineering · 13/13 tests CI en Invenio Lakehouse" }
+    ],
+    sec1Num: "01",
+    sec1Label: "Sistemas en producción",
+    sec1Title: "Arquitecturas reales operando en producción",
+    sec1Intro:
+      "Proyectos de ingeniería de datos e inteligencia artificial construidos para resolver operaciones reales con foco en confiabilidad, trazabilidad y gobernanza.",
+    systems: [
+      {
+        meta: "INNOVBO GROUP · OCT 2025 – ACTUALIDAD · AI SYSTEMS LEAD",
+        title: "Sistema Multiagente de IA para Operación Logística (13 Agentes)",
+        summary:
+          "Orquestación de punta a punta de una operación de transporte de carga —desde recepción de solicitudes y búsqueda de vehículos hasta llamadas de voz IA a conductores, validación documental, seguimiento GPS y facturación.",
+        bullets: [
+          "<strong>Orquestación con estado:</strong> LangGraph con Gemini como LLM principal y Claude como fallback; los primeros 6 agentes corren en producción sobre Cloud Run.",
+          "<strong>Tool calling nativo multicanal:</strong> agentes conversacionales sobre WhatsApp (Twilio), correo y voz IA con proveedores intercambiables en caliente.",
+          "<strong>Antifraude y copiloto operacional:</strong> validación GPS en vivo contra ruta declarada y tablero con copiloto IA con aprobación humana obligatoria para acciones críticas.",
+          "<strong>Ingeniería AI-native con guardrails:</strong> estándares AGENTS.md, bases de conocimiento por repo, solo lectura por defecto, dry-run SQL y modo shadow."
+        ],
+        flowTitle: "Flujo de ejecución",
+        flow: [
+          "01 · Ingesta WhatsApp / Correo / Voz IA → Tool Calling",
+          "02 · Orquestador LangGraph (Gemini + fallback Claude)",
+          "03 · Recomendador de vehículo + Validación GPS antifraude",
+          "04 · Auditoría de eventos en BigQuery + Copiloto Human-in-the-Loop"
+        ],
+        stack: ["LangGraph", "Gemini", "Claude", "Python", "Cloud Run", "Twilio", "ElevenLabs", "BigQuery"]
+      },
+      {
+        meta: "INNOVBO GROUP · FEB 2024 – OCT 2025 · ARQUITECTURA DESDE CERO",
+        title: "Plataforma CDC Multi-Tenant en Tiempo Real (Firestore → BigQuery)",
+        summary:
+          "Diseño y construcción desde cero del ecosistema de datos de una compañía sin equipo previo, aislando cargas analíticas de la base operacional para 12 empresas transportadoras.",
+        bullets: [
+          "<strong>Replicación CDC en tiempo real:</strong> un proyecto Firebase por empresa transportadora y Cloud Functions por colección hacia BigQuery.",
+          "<strong>Contratos y despliegues versionados:</strong> esquemas compartidos como fuente única de verdad con despliegues por empresa vía Cloud Build y Terraform.",
+          "<strong>Gobernanza multi-tenant:</strong> seudonimización SHA-256 con salt, estándar obligatorio de deduplicación y auditorías de permisos (Service Accounts, BigQuery ACLs)."
+        ],
+        flowTitle: "Topología de datos",
+        flow: [
+          "01 · 12 proyectos Firebase (Firestore) → Cloud Functions CDC",
+          "02 · Validación de esquema versionado + Deduplicación",
+          "03 · Tablas multi-tenant en BigQuery (SHA-256 salted)",
+          "04 · Vistas SQL financieras/operativas + Looker + GKE/ArgoCD"
+        ],
+        stack: ["GCP", "BigQuery", "Firestore", "Cloud Functions", "Cloud Build", "Terraform", "GKE + ArgoCD", "Looker"]
+      },
+      {
+        meta: "UBITS · OCT 2021 – FEB 2024 · DATA ENGINEER",
+        title: "Optimización de ETL (-40%) y Desacople de Monolito de Datos",
+        summary:
+          "Reestructuración de la plataforma analítica corporativa para eliminar fallos en cascada, acelerar cargas críticas y soportar la certificación ISO 9001.",
+        bullets: [
+          "<strong>Rendimiento:</strong> reducción del 40% en tiempos de carga y procesamiento de los ETLs que alimentaban toda la analítica.",
+          "<strong>Resiliencia:</strong> desacople de una solución monolítica de datos, bajando dependencias y downtime en servicios analíticos.",
+          "<strong>Seguridad y ML:</strong> políticas de privacidad/protección de datos (ISO 9001), sincronización automática entre bases de datos y modelos ML en producción."
+        ],
+        flowTitle: "Resultados clave",
+        flow: [
+          "01 · -40% tiempo de procesamiento ETL corporativo",
+          "02 · Arquitectura desacoplada sin fallos en cascada",
+          "03 · Controles de seguridad y privacidad para ISO 9001"
+        ],
+        stack: ["Python", "PySpark", "SQL", "AWS", "ETL/ELT", "Machine Learning", "ISO 9001"]
+      }
+    ],
+    sec2Num: "02",
+    sec2Label: "Repositorios públicos",
+    sec2Title: "Código abierto y productos propios en GitHub",
+    sec2Intro:
+      "Repositorios públicos auditados y activos en github.com/git-andres-patino: desde Lakehouse e IA hasta aplicaciones nativas construidas con flujos AI-native.",
+    filters: [
+      { id: "all", label: "Todos (5)" },
+      { id: "data-ai", label: "Datos & IA" },
+      { id: "product", label: "Producto & Apps" }
+    ],
+    diagramZoomHint: "Clic para ampliar diagrama",
+    repos: [
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "Data Engineering & AI · Repo Insignia",
+        lang: "Python · DuckDB · Docker",
+        name: "invenio-lakehouse",
+        title: "Invenio — Medallion Lakehouse & AI Entity Resolution",
+        desc: "Plataforma inmobiliaria multi-portal (Fincaraiz, Metrocuadrado, Properati, Ciencuadras) con arquitectura Medallion (Bronze → Silver → Gold) en DuckDB y Apache Parquet. Ejecuta resolución de entidades con embeddings FastEmbed ONNX (384-d) y teoría de grafos para eliminar duplicados y detectar arbitraje real. Validado con Pydantic v2, Docker y CI Gate (13/13 tests).",
+        repoUrl: "https://github.com/git-andres-patino/invenio-lakehouse",
+        diagram: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.svg",
+        diagramCaption: "Arquitectura Medallion + Entity Resolution (Invenio Lakehouse)",
+        stack: ["Python 3.12", "DuckDB", "Apache Parquet", "FastEmbed ONNX", "Pydantic v2", "Docker", "GitHub Actions"]
+      },
+      {
+        featured: false,
+        category: "data-ai",
+        catLabel: "Google Cloud & GenAI · PWA en vivo",
+        lang: "HTML · Python · GitHub Pages",
+        name: "genai-leader-estudio",
+        title: "GenAI Leader — PWA Neurocognitiva de Estudio",
+        desc: "Aplicación web progresiva (iPhone + Mac) para preparar la certificación Google Cloud Generative AI Leader en español, con banco estructurado de 172 preguntas mapeadas a la taxonomía oficial y despliegue continuo en GitHub Pages.",
+        repoUrl: "https://github.com/git-andres-patino/genai-leader-estudio",
+        liveUrl: "https://git-andres-patino.github.io/genai-leader-estudio/",
+        stack: ["GCP GenAI", "PWA", "Python", "JSON Taxonomy", "GitHub Pages"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "Producto iOS · Ingeniería AI-native",
+        lang: "Swift · SwiftUI",
+        name: "cuentia-app",
+        title: "Cuentia — App de Finanzas Personales (iOS)",
+        desc: "Aplicación nativa para iPhone construida en SwiftUI con datos de ejemplo inventados, diseñada con enfoque en claridad visual, arquitectura limpia y desarrollo acelerado con agentes de código.",
+        repoUrl: "https://github.com/git-andres-patino/cuentia-app",
+        stack: ["Swift", "SwiftUI", "iOS", "AI-Native Workflow"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "Utilidad macOS · Nativo",
+        lang: "Swift · macOS 15+",
+        name: "mimenu",
+        title: "MiMenu — Barra de Menú Nativa para macOS",
+        desc: "Herramienta ligera para Apple Silicon que concentra monitor del sistema, gestor de ventanas, Alt-Tab e historial del portapapeles con editor de imágenes en una sola app nativa en Swift.",
+        repoUrl: "https://github.com/git-andres-patino/mimenu",
+        stack: ["Swift", "macOS", "AppKit", "System Tools"]
+      },
+      {
+        featured: false,
+        category: "data-ai",
+        catLabel: "Dossier Técnico · Web Estática",
+        lang: "HTML · CSS · Vanilla JS",
+        name: "portafolio",
+        title: "Portafolio Técnico & Arquitectura Editorial",
+        desc: "Este mismo sitio: dossier técnico bilingüe (ES/EN) sin dependencias pesadas, diseño editorial de alto contraste, visor interactivo de diagramas SVG y publicación continua en GitHub Pages.",
+        repoUrl: "https://github.com/git-andres-patino/portafolio",
+        liveUrl: "https://git-andres-patino.github.io/portafolio/",
+        stack: ["HTML5", "CSS Tokens", "Vanilla JS", "GitHub Pages"]
+      }
+    ],
+    sec3Num: "03",
+    sec3Label: "Stack técnico",
+    sec3Title: "Herramientas que opero en producción",
+    sec3Intro: "Enfoque pragmático: tecnologías probadas en cargas reales de datos, nube y agentes de IA.",
+    stackRows: [
+      { key: "IA Generativa & Agentes", val: "LangGraph, LangChain, Gemini, Claude, Native Tool Calling, Agentes Conversacionales (WhatsApp vía Twilio, Correo, Voz IA con ElevenLabs / proveedores intercambiables), Guardrails y evaluación en producción." },
+      { key: "Datos & Big Data", val: "Python, PySpark, SQL, BigQuery, DuckDB, Apache Parquet, Pipelines CDC en tiempo real, ETL/ELT, Modelado Medallion, Pydantic v2, Deduplicación y Calidad de Datos." },
+      { key: "Cloud & Infraestructura", val: "Google Cloud Platform (BigQuery, Cloud Run, Cloud Functions, Cloud Build, Cloud Tasks, Firestore, GKE), AWS, Terraform, Kubernetes (GKE + ArgoCD), Docker, GitHub Actions." },
+      { key: "Bases de Datos & BI", val: "Firestore, MongoDB, Redis, SQL, Looker, Power BI." }
+    ],
+    sec4Num: "04",
+    sec4Label: "Trayectoria",
+    sec4Title: "8 años construyendo software, datos e IA",
+    timeline: [
+      { period: "2024 – Actualidad", role: "Senior Data Engineer & AI Systems Lead", company: "Innovbo Group · Medellín (Remoto)", note: "Arquitectura de datos desde cero (CDC 12 empresas a BigQuery) y liderazgo del sistema multiagente de 13 agentes en LangGraph." },
+      { period: "2021 – 2024", role: "Data Engineer (Jr → Mid/Senior)", company: "UBITS · Medellín", note: "Reducción de 40% en tiempos ETL, desacople del monolito de datos, seguridad ISO 9001 y modelos ML en producción." },
+      { period: "2020 – 2021", role: "Data Engineer", company: "PREDICTIVA S.A.S. · Medellín", note: "Integración multi-fuente, modelado escalable y tableros analíticos." },
+      { period: "2018 – 2020", role: "Analista de Desarrollo y Soluciones", company: "Software Estratégico · Medellín", note: "Ciclo completo de desarrollo, pruebas unitarias y mantenimiento de aplicaciones productivas." },
+      { period: "2014 – 2019", role: "Ingeniería de Sistemas", company: "Universidad Católica Luis Amigó · Medellín", note: "Pregrado + certificaciones en Python for Data Science (IBM), Científico de Datos (EAFIT), AWS y SAS." }
+    ],
+    contactTitle: "¿Buscas un Senior Data & AI Engineer para tu equipo o proyecto?",
+    contactCopy:
+      "Disponible para roles remotos asíncronos, modalidad part-time o implementación por entregables (agentes de IA en producción, automatización con LangGraph/WhatsApp/Voz y plataformas de datos en GCP/BigQuery).",
+    contactBtnEmail: "Copiar andres.patinocas@gmail.com",
+    contactBtnLinkedin: "Escribir en LinkedIn ↗",
+    contactBtnGithub: "Ver GitHub ↗",
+    colophonLeft: "Andrés Patiño · Medellín, Colombia (UTC-5) · Español Nativo · Inglés escrito/async",
+    btnRepo: "Ver repositorio ↗",
+    btnLive: "Abrir app en vivo ↗"
   },
 
-  stats: [
-    { label: "Latencia DuckDB", value: "22.15ms", subtitle: "p95: 22.74ms (Vector Store)", color: "text-sky-400" },
-    { label: "Recall (Hit@5)", value: "84.6%", subtitle: "240 Queries de Examen", color: "text-emerald-400" },
-    { label: "Golden Records", value: "83 Únicos", subtitle: "43.3% Redundancia Depurada", color: "text-amber-400" },
-    { label: "Arbitraje Récord", value: "$210M COP", subtitle: "28.0% Spread Cross-Portal", color: "text-amber-400" },
-    { label: "Idempotencia CI", value: "100%", subtitle: "25/25 Tests (0.99s E2E)", color: "text-teal-400" }
-  ],
-
-  projects: [
-    {
-      id: "istqb-rag",
-      repoUrl: "https://github.com/git-andres-patino/istqb-dani",
-      badge: "Data Platform for AI & LLMOps",
-      badgeColor: "border-sky-500/30 bg-sky-500/10 text-sky-400",
-      title: "ISTQB CTFL 4.0 — Data Platform & Automated RAG Evaluation Pipeline",
-      shortTitle: "ISTQB RAG Pipeline",
-      subtitle: "Pipeline desacoplado para ingesta no estructurada de PDF (79 págs), almacenamiento vectorial OLAP unificado en DuckDB y benchmarking automatizado con Golden Dataset oficial.",
-      story: {
-        title: "¿Por Qué Nació Este Proyecto? — Génesis y Propósito Real",
-        tagline: "De una necesidad humana cercana a una plataforma de datos verídica, sin alucinaciones y con evaluación reproducible.",
-        paragraphs: [
-          "Este proyecto no nació como un experimento teórico aislado ni como una simple demostración técnica. Nació de una <strong>situación humana y real</strong>: una persona muy cercana necesitaba prepararse y aprobar la exigente certificación oficial <strong>ISTQB Certified Tester Foundation Level (CTFL 4.0)</strong>. Al ponerme en sus zapatos, identifiqué una barrera con la que muchos nos sentimos identificados: la lectura pasiva de un documento técnico denso de 79 páginas suele ser tediosa, lenta y poco eficiente. En medio de tantas páginas conceptuales, es fácil perder el hilo de los detalles finos y los matices indispensables para el examen.",
-          "El verdadero aprendizaje y la retención profunda no se logran memorizando páginas en silencio, sino <strong>practicando activamente con preguntas de prueba</strong>. Sin embargo, recurrir a buscadores web o a un chatbot de IA genérico introducía un peligro crítico: <strong>la alucinación y la especulación</strong>. En una certificación formal con estándares rigurosos, una respuesta vaga o lo que la IA 'cree' no sirve e induce a error; se requiere exactitud milimétrica respaldada en los términos y objetivos de aprendizaje (K-levels) oficiales.",
-          "La misión de este proyecto fue crear una herramienta que hiciera del estudio algo <strong>ágil, estructurado, placentero y rigurosamente verídico</strong>: un pipeline que toma cada pregunta de examen, busca quirúrgicamente en el documento oficial el fragmento exacto que la responde y explica la razón basándose <strong>estrictamente en la documentación de la certificación</strong>. Cero opiniones inventadas: solo verdad contrastable respaldada en la fuente formal.",
-          "Resolver este reto humano sirvió como catalizador para implementar las bases completas de una <strong>plataforma de datos de producción</strong>: ingesta desacoplada de PDFs no estructurados, vector store OLAP in-process en DuckDB, vectorización eficiente en CPU con ONNX (<100MB RAM) y un marco de evaluación automatizado con CI/CD que evalúa la calidad de recuperación contra 240 preguntas oficiales con métricas formales de Information Retrieval."
+  en: {
+    editionLeft: "MEDELLÍN, COLOMBIA (UTC-5) · REMOTE / ASYNC",
+    editionStatus: "Available for remote async, part-time, or project work",
+    roleShort: "Data & AI Engineer",
+    nav: [
+      { href: "#sistemas", label: "Production Systems" },
+      { href: "#repos", label: "Repositories" },
+      { href: "#stack", label: "Stack" },
+      { href: "#trayectoria", label: "Experience" }
+    ],
+    copyEmailBtn: "Copy email",
+    emailCopied: "Copied: andres.patinocas@gmail.com",
+    heroKicker: "Engineering Dossier · Data & Production AI Agents",
+    heroTitleBefore: "I build cloud data platforms and ",
+    heroTitleAccent: "production AI agents",
+    heroLede:
+      "Systems Engineer with 8 years in technology and 6+ years in Data Engineering. I architect GCP data platforms from scratch and lead production multi-agent systems with LangGraph, Gemini, and Claude across WhatsApp, AI voice, and real-time GPS.",
+    ctaPrimary: "Explore systems & repos",
+    ctaCvEs: "CV Español (PDF)",
+    ctaCvEn: "Resume English (PDF)",
+    ledgerTitle: "Verified production ledger",
+    ledgerTag: "PRODUCTION & OSS",
+    ledger: [
+      { value: "13", title: "AI agents architected", sub: "Multi-agent LangGraph system (first 6 running in production on Cloud Run)" },
+      { value: "12", title: "Companies on real-time CDC", sub: "Multi-tenant Firestore → BigQuery pipeline with versioned schemas" },
+      { value: "-40%", title: "ETL runtime reduction", sub: "Analytics ETL restructuring & monolith decoupling at UBITS" },
+      { value: "8 yrs", title: "Engineering experience", sub: "6+ yrs in Data Engineering · 13/13 CI tests in Invenio Lakehouse" }
+    ],
+    sec1Num: "01",
+    sec1Label: "Production Systems",
+    sec1Title: "Real architectures running in production",
+    sec1Intro:
+      "Data engineering and applied AI systems built for real operational workloads with strict governance, traceability, and reliability.",
+    systems: [
+      {
+        meta: "INNOVBO GROUP · OCT 2025 – PRESENT · AI SYSTEMS LEAD",
+        title: "Production Multi-Agent AI System for Freight Operations (13 Agents)",
+        summary:
+          "End-to-end freight workflow automation—from order intake and vehicle sourcing to AI voice offers for drivers, document validation, live GPS tracking, and billing.",
+        bullets: [
+          "<strong>Stateful orchestration:</strong> LangGraph with Gemini as primary LLM and Claude as fallback; first 6 agents running in production on Cloud Run.",
+          "<strong>Omnichannel native tool calling:</strong> conversational agents across WhatsApp (Twilio), email, and AI voice with hot-swappable voice providers.",
+          "<strong>Anti-fraud & ops copilot:</strong> live GPS route validation before service confirmation plus an embedded AI copilot with mandatory human approval for sensitive actions.",
+          "<strong>AI-native engineering guardrails:</strong> AGENTS.md standards, per-repo knowledge bases, read-only defaults, SQL dry-runs, and shadow mode testing."
         ],
-        pillars: [
-          {
-            badge: "Empatía & Necesidad Real",
-            title: "Aprendizaje Activo",
-            desc: "Nació para ayudar a alguien cercano a superar una certificación clave, reemplazando la lectura pasiva de 79 páginas por práctica activa y dinámica."
-          },
-          {
-            badge: "Cero Alucinación",
-            title: "Verdad Contrastable",
-            desc: "Búsqueda quirúrgica en el Syllabus oficial. Explicaciones 100% verídicas sustentadas en la documentación formal, no en lo que la IA opina."
-          },
-          {
-            badge: "Data Platform",
-            title: "Ingeniería en Producción",
-            desc: "DuckDB columnar OLAP con vectores in-line, FastEmbed ONNX local y CI/CD Quality Gates que aseguran cero regresiones de precisión."
-          }
-        ]
-      },
-      diagram: {
-        svg: "docs/diagrams/istqb_rag_pipeline/istqb_rag_pipeline.svg",
-        png: "docs/diagrams/istqb_rag_pipeline/istqb_rag_pipeline.drawio.png",
-        drawio: "docs/diagrams/istqb_rag_pipeline/istqb_rag_pipeline.drawio",
-        caption: "Arquitectura oficial ISTQB CTFL 4.0: 6 carriles desde ingesta dual hasta CI/CD Regression Gate"
-      },
-      highlights: [
-        {
-          title: "Vector Store OLAP Unificado",
-          desc: "Almacenamiento en tabla única 'knowledge_chunks' con columna 'embedding FLOAT[384]' in-line en DuckDB, eliminando JOINs relacionales y garantizando 100% de idempotencia con ON CONFLICT DO UPDATE."
-        },
-        {
-          title: "Cero Data Leakage",
-          desc: "Desacoplamiento estricto: el Syllabus oficial de 79 páginas (extraído con PyPDF) funciona como Corpus de Conocimiento, mientras que 240 preguntas de examen operan exclusivamente como dataset held-out."
-        },
-        {
-          title: "Inferencia Local Optimizada (ONNX)",
-          desc: "Vectorización con FastEmbed ONNX (BAAI/bge-small-en-v1.5) en micro-lotes (batch=32), reduciendo el uso de RAM de 2.5GB a menos de 100MB sin requerir GPUs externas."
-        },
-        {
-          title: "Automated Regression Gate",
-          desc: "Script ci_gate_check.py en GitHub Actions que bloquea el merge si Hit@5 < 80% o si la latencia p95 supera los 250ms."
-        }
-      ],
-      metrics: [
-        { name: "Hit@1 Accuracy (Top-1)", value: "65.8%", target: "≥ 60.0%", status: "pass" },
-        { name: "Hit@3 Accuracy (Top-3)", value: "80.0%", target: "≥ 75.0%", status: "pass" },
-        { name: "Hit@5 Recall (Top-5)", value: "84.6%", target: "≥ 80.0%", status: "pass" },
-        { name: "Mean Reciprocal Rank (MRR)", value: "0.7317", target: "≥ 0.7000", status: "pass" },
-        { name: "DuckDB Latencia Media", value: "22.15 ms", target: "< 50.0 ms", status: "pass" },
-        { name: "Capítulo 6 Hit@5", value: "100.0%", target: "MRR: 0.9146", status: "pass" }
-      ],
-      stack: ["Python 3.12", "DuckDB 1.5", "FastEmbed ONNX", "Pydantic v2", "PyTest (12/12)", "Docker", "GitHub Actions"],
-      snippets: [
-        {
-          tab: "DuckDB Upsert Idempotente",
-          lang: "sql",
-          code: `-- Inserción atómica en tabla única con vector in-line
-INSERT INTO knowledge_chunks (
-    chunk_id, chapter, lo_code, title, content, keywords, embedding
-) VALUES (?, ?, ?, ?, ?, ?, ?)
-ON CONFLICT (chunk_id) DO UPDATE SET
-    content = excluded.content,
-    keywords = excluded.keywords,
-    embedding = excluded.embedding;
-
--- Búsqueda vectorial sin JOINs por similitud coseno
-SELECT chunk_id, lo_code, title,
-       list_cosine_similarity(embedding, CAST(? AS FLOAT[384])) AS similarity
-FROM knowledge_chunks
-ORDER BY similarity DESC
-LIMIT 5;`
-        },
-        {
-          tab: "Micro-Batched Embeddings",
-          lang: "python",
-          code: `from fastembed import TextEmbedding
-
-class VectorStore:
-    def __init__(self, model_name: str = "BAAI/bge-small-en-v1.5"):
-        # Carga ONNX optimizada para CPU
-        self.embedding_model = TextEmbedding(model_name=model_name)
-    
-    def generate_embeddings_batch(self, texts: list[str], batch_size: int = 32):
-        """Micro-batching seguro para evitar picos de memoria RAM."""
-        embeddings = []
-        for i in range(0, len(texts), batch_size):
-            chunk = texts[i : i + batch_size]
-            generator = self.embedding_model.embed(chunk)
-            embeddings.extend([vec.tolist() for vec in generator])
-        return embeddings`
-        },
-        {
-          tab: "CI/CD Regression Gate",
-          lang: "python",
-          code: `def verify_quality_gate(metrics: dict) -> bool:
-    """Quality gate ejecutado en GitHub Actions para prevenir degradaciones."""
-    hit5 = metrics.get("hit_at_5", 0.0)
-    p95 = metrics.get("latency_p95_ms", 999.0)
-    
-    assert hit5 >= 0.80, f"REGRESIÓN: Hit@5 ({hit5:.2%}) cayó por debajo del 80%"
-    assert p95 < 250.0, f"LATENCIA ANÓMALA: p95 ({p95:.1f}ms) superó los 250ms"
-    print("✅ Quality Gate Aprobado: 0 regresiones detectadas.")
-    return True`
-        }
-      ]
-    },
-
-    {
-      id: "real-estate-lakehouse",
-      repoUrl: "https://github.com/git-andres-patino/invenio-lakehouse",
-      badge: "Modern Medallion Lakehouse & AI Graph",
-      badgeColor: "border-amber-500/30 bg-amber-950/40 text-amber-300",
-      title: "Invenio — Real Estate Medallion Lakehouse & AI Entity Resolution",
-      shortTitle: "Invenio Lakehouse",
-      subtitle: "Arquitectura Medallion en DuckDB y Apache Parquet con resolución de entidades asistida por embeddings semánticos y teoría de grafos con guardia de diámetro anti-chaining.",
-      story: {
-        title: "¿Por Qué Nació Este Proyecto? — Claridad para Invertir en Bienes Raíces",
-        tagline: "De la incertidumbre de precios entre portales y sectores a un Lakehouse que descubre el verdadero valor del metro cuadrado.",
-        paragraphs: [
-          "Invertir en vivienda es una de las decisiones financieras más trascendentales y un campo en el que siempre he tenido un interés genuino. Sin embargo, al analizar el mercado inmobiliario, me enfrenté a una gran incertidumbre: <strong>¿cuál es el precio real del metro cuadrado en un sector determinado? ¿Cómo evolucionan los precios a lo largo del tiempo y entre diferentes épocas? ¿Están las mismas propiedades publicadas en todas las páginas web y a qué precios?</strong>",
-          "Al explorar portales como Finca Raíz, Metrocuadrado o Ciencuadras, descubrí un panorama caótico y fragmentado: un mismo apartamento físico suele aparecer publicado en múltiples páginas por diferentes inmobiliarias, pero con descripciones contradictorias, áreas con ligeras variaciones, fotos distintas y, lo más crítico, <strong>brechas de precio masivas de decenas o cientos de millones de pesos para la misma propiedad</strong>. Esta dispersión genera una falsa sensación de sobreoferta y dificulta saber si una oportunidad es una ganga real o un precio inflado.",
-          "Con la ayuda de la inteligencia artificial y la ingeniería de datos, me propuse crear un sistema que no dependiera de especulaciones ni de intuición, sino que permitiera <strong>evaluar y comprender a fondo el mercado inmobiliario</strong>: ingestar los datos de múltiples portales, cruzar las propiedades para saber con certeza cuáles están repetidas en todas las páginas, y consolidar un único <strong>Golden Record</strong> por cada inmueble físico.",
-          "Este proyecto me sirvió para estructurar las bases de un <strong>Lakehouse Medallion completo en DuckDB y Apache Parquet</strong>, combinando embeddings semánticos con teoría de grafos y guardias de diámetro anti-chaining para resolver entidades sin falsas fusiones. El resultado no solo responde con claridad cómo se comportan los precios por sector, sino que revela marts de arbitraje donde se identificaron diferencias legítimas de hasta <strong>$210.000.000 COP</strong> para un mismo apartamento entre diferentes portales."
+        flowTitle: "Execution flow",
+        flow: [
+          "01 · WhatsApp / Email / AI Voice Intake → Native Tool Calling",
+          "02 · LangGraph Orchestrator (Gemini + Claude Fallback)",
+          "03 · Vehicle Recommender + Live GPS Anti-Fraud Check",
+          "04 · BigQuery Event Auditing + Human-in-the-Loop Copilot"
         ],
-        pillars: [
-          {
-            badge: "Interés Inversor Real",
-            title: "Claridad de Precios & Sectores",
-            desc: "Nació de la necesidad de evaluar con certeza los valores reales del metro cuadrado por zona y época para tomar decisiones de inversión fundamentadas."
-          },
-          {
-            badge: "Resolución de Entidades",
-            title: "Desduplicación Cross-Portal",
-            desc: "Identifica si las propiedades están duplicadas en múltiples portales web y las consolida en un único Golden Record físico (83 inmuebles reales)."
-          },
-          {
-            badge: "Inteligencia & Arbitraje",
-            title: "Ahorro & Oportunidades Reales",
-            desc: "Descubre discrepancias de hasta $210M COP para un mismo inmueble entre portales, transformando la fragmentación en ventaja analítica."
-          }
-        ]
+        stack: ["LangGraph", "Gemini", "Claude", "Python", "Cloud Run", "Twilio", "ElevenLabs", "BigQuery"]
       },
-      diagram: {
-        svg: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.svg",
-        png: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.drawio.png",
-        drawio: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.drawio",
-        caption: "Arquitectura Invenio Medallion: 5 carriles verticales + Carril de Gobernanza, Auditoría y DLQ"
+      {
+        meta: "INNOVBO GROUP · FEB 2024 – OCT 2025 · GREENFIELD ARCHITECTURE",
+        title: "Real-Time Multi-Tenant CDC Platform (Firestore → BigQuery)",
+        summary:
+          "Designed and built the company's data ecosystem from scratch with no prior data team, isolating analytics from operational databases across 12 carrier companies.",
+        bullets: [
+          "<strong>Real-time CDC replication:</strong> one Firebase project per carrier client and Cloud Functions per collection streaming into BigQuery.",
+          "<strong>Versioned contracts & CI/CD:</strong> shared versioned schemas as the source of truth with per-company deployments via Cloud Build and Terraform.",
+          "<strong>Multi-tenant governance:</strong> salted SHA-256 pseudonymization, mandatory deduplication standards, and permission audits (Service Accounts, BigQuery ACLs)."
+        ],
+        flowTitle: "Data topology",
+        flow: [
+          "01 · 12 Firebase Projects (Firestore) → Cloud Functions CDC",
+          "02 · Versioned Schema Validation + Deduplication",
+          "03 · Multi-Tenant BigQuery Tables (Salted SHA-256)",
+          "04 · Financial/Ops SQL Views + Looker + GKE/ArgoCD"
+        ],
+        stack: ["GCP", "BigQuery", "Firestore", "Cloud Functions", "Cloud Build", "Terraform", "GKE + ArgoCD", "Looker"]
       },
-      highlights: [
-        {
-          title: "Guardia de Diámetro Anti-Chaining",
-          desc: "Restricción invariante de cluster en Disjoint-Set que calcula (max(A) - min(A))/max(A) ≤ 0.07, impidiendo la fusión espuria transitiva de propiedades disímiles."
-        },
-        {
-          title: "Candidate Blocking Estratificado O(N)",
-          desc: "Poda combinatoria matemática que reduce el espacio de comparación de 1.400.000 pares posibles a <150 candidatos (99.98% de reducción) mediante grid espacial Haversine ≤ 120m y buckets de área (±7%)."
-        },
-        {
-          title: "Scorer Compuesto Multimodal",
-          desc: "Puntuación ponderada: S = 0.45·S_text + 0.35·S_area + 0.20·S_geo, combinando similitud densa de embeddings con compatibilidad geométrica."
-        },
-        {
-          title: "Marts de Arbitraje de Mercado",
-          desc: "Detección de discrepancias de precio entre portales para un mismo inmueble físico, hallando discrepancias legítimas de hasta $210.000.000 COP (28.0% de spread)."
-        }
-      ],
-      metrics: [
-        { name: "Inmuebles Físicos Reales", value: "83 Golden Records", target: "De 120 crudos", status: "pass" },
-        { name: "Tasa de Redundancia Depurada", value: "43.3%", target: "Cero sobreconteo", status: "pass" },
-        { name: "Ahorro Récord Arbitraje", value: "$210.000.000 COP", target: "28.0% spread", status: "pass" },
-        { name: "Oportunidades Subvaloradas", value: "16 Gangas", target: "≥ 20% descuento", status: "pass" },
-        { name: "Tiempo E2E Lakehouse", value: "0.99 seg", target: "Ultra-rápido DuckDB", status: "pass" },
-        { name: "Test Suite Automatizada", value: "13 / 13 Passed", target: "100% PyTest verde", status: "pass" }
-      ],
-      stack: ["Python 3.12", "DuckDB 1.5", "Apache Parquet", "FastEmbed ONNX", "Pydantic v2", "Disjoint-Set Graph", "Docker"],
-      snippets: [
-        {
-          tab: "Guardia Anti-Chaining (Grafos)",
-          lang: "python",
-          code: `class DisjointSetWithDiameterGuard:
-    def __init__(self, elements, areas: dict[str, float]):
-        self.parent = {e: e for e in elements}
-        self.areas = {e: [areas[e]] for e in elements}
-
-    def union(self, a: str, b: str, max_area_dispersion: float = 0.07) -> bool:
-        root_a = self.find(a)
-        root_b = self.find(b)
-        if root_a == root_b:
-            return True
-
-        # Invariante: Verificar diámetro antes de fusionar
-        combined_areas = self.areas[root_a] + self.areas[root_b]
-        min_a, max_a = min(combined_areas), max(combined_areas)
-        dispersion = (max_a - min_a) / max_a if max_a > 0 else 0
-
-        if dispersion > max_area_dispersion:
-            # Rechazar unión para evitar encadenamiento transitivo espurio
-            return False
-
-        self.parent[root_b] = root_a
-        self.areas[root_a] = combined_areas
-        return True`
-        },
-        {
-          tab: "Haversine & Candidate Blocking",
-          lang: "python",
-          code: `import math
-
-def haversine_distance(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
-    """Calcula distancia geodésica esférica en metros."""
-    R = 6371000.0  # Radio medio de la Tierra en metros
-    phi1, phi2 = math.radians(lat1), math.radians(lat2)
-    dphi = math.radians(lat2 - lat1)
-    dlambda = math.radians(lon2 - lon1)
-    a = math.sin(dphi / 2)**2 + math.cos(phi1) * math.cos(phi2) * math.sin(dlambda / 2)**2
-    return 2 * R * math.asin(math.sqrt(a))
-
-def is_spatial_candidate(p1: dict, p2: dict, max_meters: float = 120.0) -> bool:
-    if p1.get("lat") and p2.get("lat"):
-        return haversine_distance(p1["lat"], p1["lon"], p2["lat"], p2["lon"]) <= max_meters
-    # Fallback sin GPS: mismo barrio normalizado y área similar (±7%)
-    return p1["barrio"] == p2["barrio"] and abs(p1["area"] - p2["area"]) / max(p1["area"], 1) <= 0.07`
-        },
-        {
-          tab: "Arbitraje Cross-Portal SQL",
-          lang: "sql",
-          code: `-- Mart dimensional de arbitraje cross-portal en DuckDB
-CREATE OR REPLACE TABLE mart_cross_portal_arbitrage AS
-WITH portal_stats AS (
-    SELECT 
-        canonical_property_id,
-        barrio,
-        area_m2,
-        COUNT(DISTINCT fuente) AS num_portales,
-        MIN(precio_cop) AS precio_minimo,
-        MAX(precio_cop) AS precio_maximo,
-        MAX(precio_cop) - MIN(precio_cop) AS spread_cop,
-        ROUND((MAX(precio_cop) - MIN(precio_cop)) * 100.0 / MAX(precio_cop), 2) AS spread_pct
-    FROM silver_listings
-    GROUP BY canonical_property_id, barrio, area_m2
-    HAVING num_portales >= 2 AND spread_cop > 0
-)
-SELECT * FROM portal_stats
-ORDER BY spread_cop DESC;`
-        }
-      ]
-    }
-  ],
-
-  techStack: [
-    {
-      category: "Data Platforms & Storage",
-      color: "border-sky-500/30 bg-sky-950/20 text-sky-300",
-      items: [
-        { name: "DuckDB 1.5", desc: "Motor OLAP columnar in-process para análisis vectorial y consultas dimensionales a ultra-alta velocidad." },
-        { name: "Apache Parquet", desc: "Almacenamiento abierto con compresión Snappy y particionamiento eficiente." },
-        { name: "PostgreSQL & Supabase", desc: "Almacenamiento relacional transaccional y pgvector para índices ANN." },
-        { name: "Data Contracts (Pydantic)", desc: "Validación de esquemas tipados en tiempo de ejecución con Dead-Letter Queues." }
-      ]
-    },
-    {
-      category: "Data for AI & LLMOps",
-      color: "border-amber-500/30 bg-amber-950/20 text-amber-300",
-      items: [
-        { name: "FastEmbed (ONNX Runtime)", desc: "Inferencia local en CPU con modelos BGE densos sin GPU externa (<100MB RAM)." },
-        { name: "IR Benchmarking (Hit@K / MRR)", desc: "Evaluación formal de Information Retrieval sobre datasets held-out de examen." },
-        { name: "Entity Resolution (Grafos)", desc: "Algoritmos Disjoint-Set con guardia de diámetro para deduplicación cross-fuente." },
-        { name: "Vector Search (Coseno Nativo)", desc: "list_cosine_similarity() parametrizado en DuckDB en <25 ms." }
-      ]
-    },
-    {
-      category: "Software Engineering & Testing",
-      color: "border-emerald-500/30 bg-emerald-950/20 text-emerald-300",
-      items: [
-        { name: "Python 3.12", desc: "Tipado estricto, dataclasses, generadores y arquitectura limpia modular." },
-        { name: "PyTest & PyTest-Cov", desc: "Suites de pruebas automatizadas (25/25 passed) para contratos, idempotencia y regresión." },
-        { name: "CI/CD Quality Gates", desc: "Workflows en GitHub Actions con bloqueos automáticos ante degradaciones métricas." },
-        { name: "Docker & Compose", desc: "Contenedores reproducibles para ejecución en cualquier entorno cloud o local." }
-      ]
-    }
-  ]
+      {
+        meta: "UBITS · OCT 2021 – FEB 2024 · DATA ENGINEER",
+        title: "ETL Optimization (-40%) & Data Monolith Decoupling",
+        summary:
+          "Restructured company-wide analytics pipelines to eliminate cascading failures, accelerate processing, and support ISO 9001 compliance.",
+        bullets: [
+          "<strong>Performance:</strong> cut load and processing times by 40% across core analytics ETLs.",
+          "<strong>Resilience:</strong> decoupled a monolithic data platform, reducing dependencies and analytics downtime.",
+          "<strong>Security & ML:</strong> implemented data privacy/protection policies (ISO 9001), cross-database synchronization, and production ML models."
+        ],
+        flowTitle: "Key outcomes",
+        flow: [
+          "01 · -40% core analytics ETL runtime",
+          "02 · Decoupled pipelines eliminating cascading failures",
+          "03 · Data privacy & security controls for ISO 9001"
+        ],
+        stack: ["Python", "PySpark", "SQL", "AWS", "ETL/ELT", "Machine Learning", "ISO 9001"]
+      }
+    ],
+    sec2Num: "02",
+    sec2Label: "Open Source",
+    sec2Title: "Public repositories & products on GitHub",
+    sec2Intro:
+      "Audited public repositories on github.com/git-andres-patino—spanning Medallion Lakehouses, Google Cloud GenAI tools, and native Apple apps built with AI-native workflows.",
+    filters: [
+      { id: "all", label: "All (5)" },
+      { id: "data-ai", label: "Data & AI" },
+      { id: "product", label: "Products & Apps" }
+    ],
+    diagramZoomHint: "Click to expand diagram",
+    repos: [
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "Data Engineering & AI · Flagship Repo",
+        lang: "Python · DuckDB · Docker",
+        name: "invenio-lakehouse",
+        title: "Invenio — Medallion Lakehouse & AI Entity Resolution",
+        desc: "Multi-portal real estate data platform implementing a Medallion architecture (Bronze → Silver → Gold) on DuckDB & Apache Parquet. Runs AI-assisted Entity Resolution with FastEmbed ONNX (384-d embeddings) and graph diameter constraints to deduplicate listings and detect arbitrage. Validated with Pydantic v2, Docker, and GitHub Actions CI Gate (13/13 tests).",
+        repoUrl: "https://github.com/git-andres-patino/invenio-lakehouse",
+        diagram: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.svg",
+        diagramCaption: "Medallion Architecture + Entity Resolution (Invenio Lakehouse)",
+        stack: ["Python 3.12", "DuckDB", "Apache Parquet", "FastEmbed ONNX", "Pydantic v2", "Docker", "GitHub Actions"]
+      },
+      {
+        featured: false,
+        category: "data-ai",
+        catLabel: "Google Cloud & GenAI · Live PWA",
+        lang: "HTML · Python · GitHub Pages",
+        name: "genai-leader-estudio",
+        title: "GenAI Leader — Neurocognitive Study PWA",
+        desc: "Progressive Web App (iPhone + Mac) for Google Cloud Generative AI Leader exam prep in Spanish, featuring 172 structured questions mapped to the official taxonomy and continuous deployment on GitHub Pages.",
+        repoUrl: "https://github.com/git-andres-patino/genai-leader-estudio",
+        liveUrl: "https://git-andres-patino.github.io/genai-leader-estudio/",
+        stack: ["GCP GenAI", "PWA", "Python", "JSON Taxonomy", "GitHub Pages"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "iOS Product · AI-Native Engineering",
+        lang: "Swift · SwiftUI",
+        name: "cuentia-app",
+        title: "Cuentia — Personal Finance iOS App",
+        desc: "Native iPhone personal finance app built with SwiftUI using sample data, focused on clean visual hierarchy, maintainable state, and AI-native product delivery.",
+        repoUrl: "https://github.com/git-andres-patino/cuentia-app",
+        stack: ["Swift", "SwiftUI", "iOS", "AI-Native Workflow"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "macOS Utility · Native",
+        lang: "Swift · macOS 15+",
+        name: "mimenu",
+        title: "MiMenu — Native macOS Menu Bar Utility",
+        desc: "Lightweight Apple Silicon utility combining system monitor, window manager, Alt-Tab switcher, and clipboard history with an image editor in a single native Swift app.",
+        repoUrl: "https://github.com/git-andres-patino/mimenu",
+        stack: ["Swift", "macOS", "AppKit", "System Tools"]
+      },
+      {
+        featured: false,
+        category: "data-ai",
+        catLabel: "Technical Dossier · Static Web",
+        lang: "HTML · CSS · Vanilla JS",
+        name: "portafolio",
+        title: "Technical Portfolio & Editorial Architecture",
+        desc: "This site: a zero-bloat bilingual (ES/EN) engineering dossier with locked design tokens, interactive SVG architecture viewer, and continuous GitHub Pages deployment.",
+        repoUrl: "https://github.com/git-andres-patino/portafolio",
+        liveUrl: "https://git-andres-patino.github.io/portafolio/",
+        stack: ["HTML5", "CSS Tokens", "Vanilla JS", "GitHub Pages"]
+      }
+    ],
+    sec3Num: "03",
+    sec3Label: "Technical Stack",
+    sec3Title: "Tools I operate in production",
+    sec3Intro: "Pragmatic stack proven across real-time cloud data workloads and multi-agent AI systems.",
+    stackRows: [
+      { key: "GenAI & Agents", val: "LangGraph, LangChain, Gemini, Claude, Native Tool Calling, Conversational Agents (WhatsApp via Twilio, Email, AI Voice with ElevenLabs / hot-swappable providers), Production Guardrails." },
+      { key: "Data & Big Data", val: "Python, PySpark, SQL, BigQuery, DuckDB, Apache Parquet, Real-Time CDC Pipelines, ETL/ELT, Medallion Modeling, Pydantic v2, Deduplication & Data Quality." },
+      { key: "Cloud & Infra", val: "Google Cloud Platform (BigQuery, Cloud Run, Cloud Functions, Cloud Build, Cloud Tasks, Firestore, GKE), AWS, Terraform, Kubernetes (GKE + ArgoCD), Docker, GitHub Actions." },
+      { key: "Databases & BI", val: "Firestore, MongoDB, Redis, SQL, Looker, Power BI." }
+    ],
+    sec4Num: "04",
+    sec4Label: "Experience",
+    sec4Title: "8 years building software, data, and AI",
+    timeline: [
+      { period: "2024 – Present", role: "Senior Data Engineer & AI Systems Lead", company: "Innovbo Group · Medellín (Remote)", note: "Greenfield data architecture (12-company CDC to BigQuery) and technical lead for a 13-agent LangGraph system." },
+      { period: "2021 – 2024", role: "Data Engineer (Jr → Mid/Senior)", company: "UBITS · Medellín", note: "40% ETL runtime reduction, data monolith decoupling, ISO 9001 data security, and production ML models." },
+      { period: "2020 – 2021", role: "Data Engineer", company: "PREDICTIVA S.A.S. · Medellín", note: "Multi-source data integration, scalable data modeling, and business dashboards." },
+      { period: "2018 – 2020", role: "Software Development & Solutions Analyst", company: "Software Estratégico · Medellín", note: "Full-lifecycle production software delivery, unit testing, and maintenance." },
+      { period: "2014 – 2019", role: "B.S. in Systems Engineering", company: "Universidad Católica Luis Amigó · Medellín", note: "Degree + certifications in Python for Data Science (IBM), Data Science (EAFIT), AWS, and SAS." }
+    ],
+    contactTitle: "Need a Senior Data & AI Engineer for your team or project?",
+    contactCopy:
+      "Available for remote async roles, part-time engagements, or deliverable-based projects (production AI agents, LangGraph/WhatsApp/Voice automation, and GCP/BigQuery data platforms).",
+    contactBtnEmail: "Copy andres.patinocas@gmail.com",
+    contactBtnLinkedin: "Message on LinkedIn ↗",
+    contactBtnGithub: "View GitHub ↗",
+    colophonLeft: "Andrés Patiño · Medellín, Colombia (UTC-5) · Native Spanish · Written/Async English",
+    btnRepo: "View repository ↗",
+    btnLive: "Open live app ↗"
+  }
 };
