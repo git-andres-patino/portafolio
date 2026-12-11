@@ -30,7 +30,7 @@ Antes de generar el código del diagrama o escribir XML, el agente **DEBE** preg
 
 ## 2. Motor Dinámico de Logos (`fetch_logos.py`)
 
-No se usan listas rígidas ni hardcodeadas. El script [`skills/diagram-creation/scripts/fetch_logos.py`](file:///Users/andrespatino/Documents/repos/analitycs-loggiapp-agents/skills/diagram-creation/scripts/fetch_logos.py) permite solicitar **cualquier lista de tecnologías** y resuelve automáticamente sus vectores SVG mediante un pipeline en cascada:
+No se usan listas rígidas ni hardcodeadas. El script [`skills/diagram-creation/scripts/fetch_logos.py`](diagram-creation/scripts/fetch_logos.py) permite solicitar **cualquier lista de tecnologías** y resuelve automáticamente sus vectores SVG mediante un pipeline en cascada:
 
 ```
 [Lista Dinámica de Tecnologías]
