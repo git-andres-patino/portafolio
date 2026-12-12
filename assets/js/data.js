@@ -103,7 +103,7 @@ const PORTFOLIO_CONTENT = {
     sec2Intro:
       "Repositorios públicos auditados y activos en github.com/git-andres-patino: desde Lakehouse e IA hasta aplicaciones nativas construidas con flujos AI-native.",
     filters: [
-      { id: "all", label: "Todos (5)" },
+      { id: "all", label: "Todos (6)" },
       { id: "data-ai", label: "Datos & IA" },
       { id: "product", label: "Producto & Apps" }
     ],
@@ -137,13 +137,26 @@ const PORTFOLIO_CONTENT = {
       {
         featured: false,
         category: "product",
-        catLabel: "Producto iOS · Ingeniería AI-native",
+        catLabel: "App iOS + IA · Demo en vivo",
+        lang: "TypeScript · React · Capacitor · Gemini",
+        name: "km0",
+        title: "Kilómetro Cero (km0) — App de Lugares con Gemini",
+        desc: "Aplicación personal para guardar y descubrir lugares (dónde comer, dormir y qué hacer) construida con React, Capacitor iOS y asistente con Gemini. Incluye demo interactiva en vivo y exploración de diseño en modo claro y oscuro.",
+        repoUrl: "https://github.com/git-andres-patino/km0",
+        liveUrl: "https://git-andres-patino.github.io/km0/",
+        stack: ["TypeScript", "React", "Capacitor iOS", "Gemini", "GitHub Pages"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "Producto iOS · Demo en vivo",
         lang: "Swift · SwiftUI",
         name: "cuentia-app",
         title: "Cuentia — App de Finanzas Personales (iOS)",
-        desc: "Aplicación nativa para iPhone construida en SwiftUI con datos de ejemplo inventados, diseñada con enfoque en claridad visual, arquitectura limpia y desarrollo acelerado con agentes de código.",
+        desc: "Aplicación nativa para iPhone en SwiftUI que captura avisos bancarios por SMS (Atajos) y correo con deduplicación automática, control de topes, gastos fijos, créditos y patrimonio (datos de ejemplo).",
         repoUrl: "https://github.com/git-andres-patino/cuentia-app",
-        stack: ["Swift", "SwiftUI", "iOS", "AI-Native Workflow"]
+        liveUrl: "https://git-andres-patino.github.io/cuentia-app/",
+        stack: ["Swift", "SwiftUI", "iOS", "Deduplicación", "GitHub Pages"]
       },
       {
         featured: false,
@@ -298,7 +311,7 @@ const PORTFOLIO_CONTENT = {
     sec2Intro:
       "Audited public repositories on github.com/git-andres-patino—spanning Medallion Lakehouses, Google Cloud GenAI tools, and native Apple apps built with AI-native workflows.",
     filters: [
-      { id: "all", label: "All (5)" },
+      { id: "all", label: "All (6)" },
       { id: "data-ai", label: "Data & AI" },
       { id: "product", label: "Products & Apps" }
     ],
@@ -332,13 +345,26 @@ const PORTFOLIO_CONTENT = {
       {
         featured: false,
         category: "product",
-        catLabel: "iOS Product · AI-Native Engineering",
+        catLabel: "iOS + AI App · Live Demo",
+        lang: "TypeScript · React · Capacitor · Gemini",
+        name: "km0",
+        title: "Kilómetro Cero (km0) — Places App with Gemini",
+        desc: "Personal app to save and discover places (eat, stay, explore) built with React, Capacitor iOS, and a Gemini assistant. Includes a live interactive demo and full light/dark design exploration.",
+        repoUrl: "https://github.com/git-andres-patino/km0",
+        liveUrl: "https://git-andres-patino.github.io/km0/",
+        stack: ["TypeScript", "React", "Capacitor iOS", "Gemini", "GitHub Pages"]
+      },
+      {
+        featured: false,
+        category: "product",
+        catLabel: "iOS Product · Live Preview",
         lang: "Swift · SwiftUI",
         name: "cuentia-app",
         title: "Cuentia — Personal Finance iOS App",
-        desc: "Native iPhone personal finance app built with SwiftUI using sample data, focused on clean visual hierarchy, maintainable state, and AI-native product delivery.",
+        desc: "Native SwiftUI iPhone app that captures bank purchase alerts via iOS Shortcuts SMS and email with automatic deduplication, budget caps, recurring bills, and net worth tracking (sample data).",
         repoUrl: "https://github.com/git-andres-patino/cuentia-app",
-        stack: ["Swift", "SwiftUI", "iOS", "AI-Native Workflow"]
+        liveUrl: "https://git-andres-patino.github.io/cuentia-app/",
+        stack: ["Swift", "SwiftUI", "iOS", "Deduplication", "GitHub Pages"]
       },
       {
         featured: false,
