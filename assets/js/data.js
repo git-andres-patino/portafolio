@@ -40,7 +40,7 @@ const PORTFOLIO_CONTENT = {
       "Proyectos de ingeniería de datos e inteligencia artificial construidos para resolver operaciones reales con foco en confiabilidad, trazabilidad y gobernanza.",
     systems: [
       {
-        meta: "INNOVBO GROUP · OCT 2025 – ACTUALIDAD · AI SYSTEMS LEAD",
+        meta: "INNOVBO GROUP · OCT 2025 – ACTUALIDAD · SENIOR DATA ENGINEER",
         title: "Sistema Multiagente de IA para Operación Logística (13 Agentes)",
         summary:
           "Orquestación de punta a punta de una operación de transporte de carga —desde recepción de solicitudes y búsqueda de vehículos hasta llamadas de voz IA a conductores, validación documental, seguimiento GPS y facturación.",
@@ -183,7 +183,7 @@ const PORTFOLIO_CONTENT = {
     sec4Label: "Trayectoria",
     sec4Title: "8 años construyendo software, datos e IA",
     timeline: [
-      { period: "2024 – Actualidad", role: "Senior Data Engineer & AI Systems Lead", company: "Innovbo Group · Medellín (Remoto)", note: "Arquitectura de datos desde cero (CDC 12 empresas a BigQuery) y liderazgo del sistema multiagente de 13 agentes en LangGraph." },
+      { period: "2024 – Actualidad", role: "Senior Data Engineer", company: "Innovbo Group · Medellín (Remoto)", note: "Arquitectura de datos desde cero (CDC 12 empresas a BigQuery) y liderazgo del sistema multiagente de 13 agentes en LangGraph." },
       { period: "2021 – 2024", role: "Data Engineer (Jr → Mid/Senior)", company: "UBITS · Medellín", note: "Reducción de 40% en tiempos ETL, desacople del monolito de datos, seguridad ISO 9001 y modelos ML en producción." },
       { period: "2020 – 2021", role: "Data Engineer", company: "PREDICTIVA S.A.S. · Medellín", note: "Integración multi-fuente, modelado escalable y tableros analíticos." },
       { period: "2018 – 2020", role: "Analista de Desarrollo y Soluciones", company: "Software Estratégico · Medellín", note: "Ciclo completo de desarrollo, pruebas unitarias y mantenimiento de aplicaciones productivas." },
@@ -235,7 +235,7 @@ const PORTFOLIO_CONTENT = {
       "Data engineering and applied AI systems built for real operational workloads with strict governance, traceability, and reliability.",
     systems: [
       {
-        meta: "INNOVBO GROUP · OCT 2025 – PRESENT · AI SYSTEMS LEAD",
+        meta: "INNOVBO GROUP · OCT 2025 – PRESENT · SENIOR DATA ENGINEER",
         title: "Production Multi-Agent AI System for Freight Operations (13 Agents)",
         summary:
           "End-to-end freight workflow automation—from order intake and vehicle sourcing to AI voice offers for drivers, document validation, live GPS tracking, and billing.",
@@ -378,7 +378,7 @@ const PORTFOLIO_CONTENT = {
     sec4Label: "Experience",
     sec4Title: "8 years building software, data, and AI",
     timeline: [
-      { period: "2024 – Present", role: "Senior Data Engineer & AI Systems Lead", company: "Innovbo Group · Medellín (Remote)", note: "Greenfield data architecture (12-company CDC to BigQuery) and technical lead for a 13-agent LangGraph system." },
+      { period: "2024 – Present", role: "Senior Data Engineer", company: "Innovbo Group · Medellín (Remote)", note: "Greenfield data architecture (12-company CDC to BigQuery) and technical lead for a 13-agent LangGraph system." },
       { period: "2021 – 2024", role: "Data Engineer (Jr → Mid/Senior)", company: "UBITS · Medellín", note: "40% ETL runtime reduction, data monolith decoupling, ISO 9001 data security, and production ML models." },
       { period: "2020 – 2021", role: "Data Engineer", company: "PREDICTIVA S.A.S. · Medellín", note: "Multi-source data integration, scalable data modeling, and business dashboards." },
       { period: "2018 – 2020", role: "Software Development & Solutions Analyst", company: "Software Estratégico · Medellín", note: "Full-lifecycle production software delivery, unit testing, and maintenance." },
