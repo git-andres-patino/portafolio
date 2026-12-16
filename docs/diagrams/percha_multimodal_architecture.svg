@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Arquitectura Multimodal y Control de Costos de Percha">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#171614" />
+    </marker>
+    <marker id="arrow2-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1e4d45" />
+    </marker>
+    <style>
+      .bg { fill: #faf8f4; }
+      .kicker { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; fill: #1e4d45; letter-spacing: 1.2px; }
+      .title { font: 700 18px Georgia, serif; fill: #171614; }
+      .box { fill: #ffffff; stroke: #171614; stroke-width: 1.5; rx: 4; }
+      .box-soft { fill: #f1ece1; stroke: #8c8578; stroke-width: 1.2; rx: 4; }
+      .box-accent { fill: #f7e6e0; stroke: #b63b1e; stroke-width: 1.6; rx: 4; }
+      .box-teal { fill: #e1eeea; stroke: #1e4d45; stroke-width: 1.6; rx: 4; }
+      .step-num { font: 600 10px 'IBM Plex Mono', ui-monospace, monospace; fill: #666156; }
+      .h { font: 600 13px -apple-system, BlinkMacSystemFont, sans-serif; fill: #171614; }
+      .sub { font: 400 11px -apple-system, BlinkMacSystemFont, sans-serif; fill: #4a463f; }
+      .mono { font: 500 10.5px 'IBM Plex Mono', ui-monospace, monospace; fill: #b63b1e; }
+      .edge { stroke: #171614; stroke-width: 1.5; fill: none; marker-end: url(#arrow2); }
+      .edge-teal { stroke: #1e4d45; stroke-width: 1.6; fill: none; marker-end: url(#arrow2-teal); }
+      .pill { fill: #1e4d45; rx: 3; }
+      .pill-txt { font: 600 10px 'IBM Plex Mono', ui-monospace, monospace; fill: #faf8f4; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="960" height="360" />
+
+  <!-- Header -->
+  <text x="28" y="34" class="kicker">PERCHA (GUARDARROPA) · MULTIMODAL VISION + ZERO-REIMAGE COST GUARDRAILS</text>
+  <text x="28" y="58" class="title">Catalogación visual una sola vez + estilista IA solo en JSON con circuit breaker ($0 COP)</text>
+  <line x1="28" y1="72" x2="932" y2="72" stroke="#d4cdc0" stroke-width="1" />
+
+  <!-- Stage 1 -->
+  <rect x="28" y="96" width="184" height="198" class="box-soft" />
+  <text x="42" y="116" class="step-num">01 · CAPTURA (IOS / PWA)</text>
+  <rect x="42" y="132" width="156" height="58" class="box" />
+  <text x="54" y="152" class="h">Foto de Prenda</text>
+  <text x="54" y="168" class="sub">Cámara o galería con</text>
+  <text x="54" y="181" class="sub">vista previa editable</text>
+
+  <rect x="42" y="200" width="156" height="58" class="box" />
+  <text x="54" y="220" class="h">Cuerpo Completo</text>
+  <text x="54" y="236" class="sub">Guarda pinta y detecta</text>
+  <text x="54" y="249" class="sub">prendas visibles</text>
+
+  <!-- Stage 2 -->
+  <rect x="248" y="96" width="204" height="198" class="box-teal" />
+  <text x="262" y="116" class="step-num">02 · VISIÓN MULTIMODAL</text>
+  <rect x="262" y="132" width="176" height="84" class="box" />
+  <text x="274" y="152" class="h">Gemini Multimodal</text>
+  <text x="274" y="169" class="sub">• Categoría y subtipo</text>
+  <text x="274" y="184" class="sub">• Color real y formalidad</text>
+  <text x="274" y="199" class="sub">• Clima ideal por prenda</text>
+
+  <rect x="262" y="226" width="176" height="52" class="box-accent" />
+  <text x="274" y="245" class="mono">GUARDRAILS DE COSTO</text>
+  <text x="274" y="261" class="sub">Topes diarios + parada tras</text>
+  <text x="274" y="273" class="sub">3 errores seguidos ($0 COP)</text>
+
+  <!-- Stage 3 -->
+  <rect x="488" y="96" width="194" height="198" class="box" />
+  <text x="502" y="116" class="step-num">03 · CATÁLOGO LOCAL</text>
+  <rect x="502" y="132" width="166" height="76" class="box-soft" />
+  <text x="514" y="152" class="h">IndexedDB Local</text>
+  <text x="514" y="169" class="sub">Metadatos JSON ligeros</text>
+  <text x="514" y="184" class="sub">+ contador de uso para</text>
+  <text x="514" y="197" class="sub">rotar prendas olvidadas</text>
+
+  <rect x="502" y="220" width="166" height="56" class="box" />
+  <text x="514" y="239" class="h">Privacidad Total</text>
+  <text x="514" y="255" class="sub">Fotos reales en repo</text>
+  <text x="514" y="268" class="sub">privado aparte</text>
+
+  <!-- Stage 4 -->
+  <rect x="718" y="96" width="214" height="198" class="box-accent" />
+  <text x="732" y="116" class="step-num">04 · ESTILISTA SOLO TEXTO</text>
+  <rect x="732" y="132" width="186" height="84" class="box" />
+  <text x="744" y="152" class="h">Gemini Text-Only JSON</text>
+  <text x="744" y="169" class="sub">Recibe catálogo JSON + clima</text>
+  <text x="744" y="184" class="sub">y ocasión. Nunca reenvía</text>
+  <text x="744" y="199" class="sub">imágenes en cada consulta.</text>
+
+  <rect x="732" y="228" width="162" height="24" class="pill" />
+  <text x="742" y="244" class="pill-txt">2 PINTAS REALES / CLIMA</text>
+  <text x="732" y="274" class="sub">Demo viva: GitHub Pages</text>
+
+  <!-- Connectors -->
+  <line x1="212" y1="195" x2="246" y2="195" class="edge" />
+  <line x1="452" y1="195" x2="486" y2="195" class="edge" />
+  <line x1="682" y1="195" x2="716" y2="195" class="edge-teal" />
+
+  <!-- Footer -->
+  <text x="28" y="332" class="step-num">STACK: REACT 19 · TYPESCRIPT · VITE 6 · CAPACITOR 8 (IOS) · INDEXEDDB · GEMINI MULTIMODAL · GITHUB: GIT-ANDRES-PATINO/GUARDARROPA</text>
+</svg>

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-label="Arquitectura RAG On-Device de Memo">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#171614" />
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b63b1e" />
+    </marker>
+    <style>
+      .bg { fill: #faf8f4; }
+      .kicker { font: 600 11px 'IBM Plex Mono', ui-monospace, monospace; fill: #b63b1e; letter-spacing: 1.2px; }
+      .title { font: 700 18px Georgia, serif; fill: #171614; }
+      .box { fill: #ffffff; stroke: #171614; stroke-width: 1.5; rx: 4; }
+      .box-soft { fill: #f1ece1; stroke: #8c8578; stroke-width: 1.2; rx: 4; }
+      .box-accent { fill: #f7e6e0; stroke: #b63b1e; stroke-width: 1.6; rx: 4; }
+      .box-teal { fill: #e1eeea; stroke: #1e4d45; stroke-width: 1.6; rx: 4; }
+      .step-num { font: 600 10px 'IBM Plex Mono', ui-monospace, monospace; fill: #666156; }
+      .h { font: 600 13px -apple-system, BlinkMacSystemFont, sans-serif; fill: #171614; }
+      .sub { font: 400 11px -apple-system, BlinkMacSystemFont, sans-serif; fill: #4a463f; }
+      .mono { font: 500 10.5px 'IBM Plex Mono', ui-monospace, monospace; fill: #1e4d45; }
+      .edge { stroke: #171614; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+      .edge-accent { stroke: #b63b1e; stroke-width: 1.6; fill: none; marker-end: url(#arrow-accent); }
+      .pill { fill: #171614; rx: 3; }
+      .pill-txt { font: 600 10px 'IBM Plex Mono', ui-monospace, monospace; fill: #faf8f4; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="960" height="360" />
+
+  <!-- Header -->
+  <text x="28" y="34" class="kicker">MEMO · PERSONAL ON-DEVICE RAG ARCHITECTURE (IOS 26 · SWIFTUI)</text>
+  <text x="28" y="58" class="title">De enlaces sociales a conocimiento estructurado y búsqueda RAG 100% en el teléfono</text>
+  <line x1="28" y1="72" x2="932" y2="72" stroke="#d4cdc0" stroke-width="1" />
+
+  <!-- Stage 1: Sources -->
+  <rect x="28" y="96" width="178" height="198" class="box-soft" />
+  <text x="42" y="116" class="step-num">01 · FUENTES (SOLO LINK)</text>
+  <rect x="42" y="130" width="150" height="32" class="box" />
+  <text x="54" y="150" class="h">YouTube</text>
+  <rect x="42" y="170" width="150" height="32" class="box" />
+  <text x="54" y="190" class="h">TikTok &amp; Instagram</text>
+  <rect x="42" y="210" width="150" height="32" class="box" />
+  <text x="54" y="230" class="h">Artículos Web</text>
+  <text x="42" y="266" class="sub">No almacena video pesado;</text>
+  <text x="42" y="281" class="sub">guarda solo URL + hallazgos.</text>
+
+  <!-- Stage 2: Extraction -->
+  <rect x="242" y="96" width="206" height="198" class="box" />
+  <text x="256" y="116" class="step-num">02 · INGESTA &amp; EXTRACCIÓN</text>
+  <rect x="256" y="130" width="178" height="58" class="box-accent" />
+  <text x="268" y="150" class="h">Gemini Multimodal</text>
+  <text x="268" y="166" class="sub">Analiza video YouTube y extrae</text>
+  <text x="268" y="180" class="sub">fichas estructuradas + minuto</text>
+
+  <rect x="256" y="198" width="178" height="54" class="box-soft" />
+  <text x="268" y="218" class="h">Apify Audio + Gemini</text>
+  <text x="268" y="234" class="sub">Audio de Reels y TikTok →</text>
+  <text x="268" y="247" class="sub">y segmenta en hallazgos</text>
+
+  <text x="256" y="276" class="mono">Recetas · Lugares · Libros</text>
+
+  <!-- Stage 3: Local Storage -->
+  <rect x="484" y="96" width="202" height="198" class="box-teal" />
+  <text x="498" y="116" class="step-num">03 · MEMORIA LOCAL (IOS)</text>
+  <rect x="498" y="130" width="174" height="68" class="box" />
+  <text x="510" y="150" class="h">SQLite On-Device</text>
+  <text x="510" y="166" class="sub">Fichas normalizadas:</text>
+  <text x="510" y="180" class="sub">ingredientes, rutas, precios</text>
+
+  <rect x="498" y="208" width="174" height="44" class="box" />
+  <text x="510" y="227" class="h">iOS Keychain</text>
+  <text x="510" y="242" class="sub">Credenciales seguras locales</text>
+
+  <rect x="498" y="262" width="118" height="22" class="pill" />
+  <text x="508" y="277" class="pill-txt">COSTO: $0 COP</text>
+
+  <!-- Stage 4: On-Device RAG -->
+  <rect x="722" y="96" width="210" height="198" class="box-accent" />
+  <text x="736" y="116" class="step-num">04 · RAG EN EL TELÉFONO</text>
+  <rect x="736" y="130" width="182" height="72" class="box" />
+  <text x="748" y="150" class="h">Apple Foundation Models</text>
+  <text x="748" y="166" class="sub">Inferencia 100% local sin</text>
+  <text x="748" y="180" class="sub">salir del iPhone (privacidad)</text>
+
+  <rect x="736" y="212" width="182" height="68" class="box-soft" />
+  <text x="748" y="230" class="mono">«¿Qué recetas con papa</text>
+  <text x="748" y="244" class="mono">tengo guardadas?»</text>
+  <text x="748" y="264" class="sub">→ Respuesta citada + minuto</text>
+
+  <!-- Connectors -->
+  <line x1="206" y1="195" x2="240" y2="195" class="edge" />
+  <line x1="448" y1="195" x2="482" y2="195" class="edge" />
+  <line x1="686" y1="195" x2="720" y2="195" class="edge-accent" />
+
+  <!-- Footer Note -->
+  <text x="28" y="332" class="step-num">STACK: SWIFTUI (IOS 26) · XCODEGEN · SQLITE · GEMINI · APIFY · APPLE FOUNDATION MODELS · GITHUB: GIT-ANDRES-PATINO/MEMO</text>
+</svg>

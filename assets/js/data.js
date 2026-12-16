@@ -103,12 +103,25 @@ const PORTFOLIO_CONTENT = {
     sec2Intro:
       "Repositorios públicos auditados y activos en github.com/git-andres-patino: desde Lakehouse e IA hasta aplicaciones nativas construidas con flujos AI-native.",
     filters: [
-      { id: "all", label: "Todos (6)" },
-      { id: "data-ai", label: "Datos & IA" },
-      { id: "product", label: "Producto & Apps" }
+      { id: "all", label: "Todos (8)" },
+      { id: "data-ai", label: "IA, RAG & Datos (5)" },
+      { id: "product", label: "Apps & Producto (3)" }
     ],
     diagramZoomHint: "Clic para ampliar diagrama",
     repos: [
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "RAG On-Device & IA · Nuevo Repo",
+        lang: "SwiftUI · SQLite · Apple Foundation Models",
+        name: "memo",
+        title: "Memo — Tu RAG Personal On-Device (iOS 26)",
+        desc: "App de iPhone para guardar links de YouTube, TikTok, Instagram y web, extraer hallazgos estructurados con su minuto exacto (Gemini + Apify) y consultar todo mediante RAG 100% local en el teléfono usando Apple Foundation Models y SQLite (claves en iOS Keychain, costo $0 COP).",
+        repoUrl: "https://github.com/git-andres-patino/memo",
+        diagram: "docs/diagrams/memo_rag_architecture.svg",
+        diagramCaption: "Arquitectura RAG On-Device (Memo · Gemini + Apify + SQLite + Apple FM)",
+        stack: ["RAG On-Device", "Apple Foundation Models", "Gemini", "Apify", "SQLite", "SwiftUI", "iOS Keychain"]
+      },
       {
         featured: true,
         category: "data-ai",
@@ -121,6 +134,20 @@ const PORTFOLIO_CONTENT = {
         diagram: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.svg",
         diagramCaption: "Arquitectura Medallion + Entity Resolution (Invenio Lakehouse)",
         stack: ["Python 3.12", "DuckDB", "Apache Parquet", "FastEmbed ONNX", "Pydantic v2", "Docker", "GitHub Actions"]
+      },
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "Gemini Multimodal · Demo en vivo",
+        lang: "TypeScript · React 19 · Capacitor iOS",
+        name: "guardarropa",
+        title: "Percha — Guardarropa Inteligente con Gemini Multimodal",
+        desc: "App para iPhone y web que cataloga prendas y fotos de cuerpo completo una sola vez con Gemini multimodal en IndexedDB local. Su estilista IA recomienda pintas según clima y ocasión enviando solo texto JSON (nunca reenvía fotos), con topes diarios y circuit breaker tras 3 errores ($0 COP).",
+        repoUrl: "https://github.com/git-andres-patino/guardarropa",
+        liveUrl: "https://git-andres-patino.github.io/guardarropa/",
+        diagram: "docs/diagrams/percha_multimodal_architecture.svg",
+        diagramCaption: "Arquitectura Multimodal + Control de Costos (Percha)",
+        stack: ["Gemini Multimodal", "React 19", "TypeScript", "Capacitor iOS", "IndexedDB", "Cost Guardrails"]
       },
       {
         featured: false,
@@ -136,7 +163,7 @@ const PORTFOLIO_CONTENT = {
       },
       {
         featured: false,
-        category: "product",
+        category: "data-ai",
         catLabel: "App iOS + IA · Demo en vivo",
         lang: "TypeScript · React · Capacitor · Gemini",
         name: "km0",
@@ -171,7 +198,7 @@ const PORTFOLIO_CONTENT = {
       },
       {
         featured: false,
-        category: "data-ai",
+        category: "product",
         catLabel: "Dossier Técnico · Web Estática",
         lang: "HTML · CSS · Vanilla JS",
         name: "portafolio",
@@ -311,12 +338,25 @@ const PORTFOLIO_CONTENT = {
     sec2Intro:
       "Audited public repositories on github.com/git-andres-patino—spanning Medallion Lakehouses, Google Cloud GenAI tools, and native Apple apps built with AI-native workflows.",
     filters: [
-      { id: "all", label: "All (6)" },
-      { id: "data-ai", label: "Data & AI" },
-      { id: "product", label: "Products & Apps" }
+      { id: "all", label: "All (8)" },
+      { id: "data-ai", label: "AI, RAG & Data (5)" },
+      { id: "product", label: "Apps & Product (3)" }
     ],
     diagramZoomHint: "Click to expand diagram",
     repos: [
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "On-Device RAG & AI · New Repo",
+        lang: "SwiftUI · SQLite · Apple Foundation Models",
+        name: "memo",
+        title: "Memo — Personal On-Device RAG (iOS 26)",
+        desc: "iPhone app to save YouTube, TikTok, Instagram, and web links, extract structured findings with exact timestamps (Gemini + Apify), and query everything via 100% local on-device RAG powered by Apple Foundation Models and SQLite (iOS Keychain secrets, $0 cost).",
+        repoUrl: "https://github.com/git-andres-patino/memo",
+        diagram: "docs/diagrams/memo_rag_architecture.svg",
+        diagramCaption: "On-Device RAG Architecture (Memo · Gemini + Apify + SQLite + Apple FM)",
+        stack: ["On-Device RAG", "Apple Foundation Models", "Gemini", "Apify", "SQLite", "SwiftUI", "iOS Keychain"]
+      },
       {
         featured: true,
         category: "data-ai",
@@ -329,6 +369,20 @@ const PORTFOLIO_CONTENT = {
         diagram: "docs/diagrams/real_estate_lakehouse/real_estate_lakehouse.svg",
         diagramCaption: "Medallion Architecture + Entity Resolution (Invenio Lakehouse)",
         stack: ["Python 3.12", "DuckDB", "Apache Parquet", "FastEmbed ONNX", "Pydantic v2", "Docker", "GitHub Actions"]
+      },
+      {
+        featured: true,
+        category: "data-ai",
+        catLabel: "Gemini Multimodal · Live Demo",
+        lang: "TypeScript · React 19 · Capacitor iOS",
+        name: "guardarropa",
+        title: "Percha — Smart Wardrobe with Gemini Multimodal",
+        desc: "iPhone & web app that catalogs garments and full-body photos once using Gemini multimodal into local IndexedDB. Its AI stylist recommends outfits by weather and occasion sending text-only JSON (never re-sending images), with daily caps and a 3-error circuit breaker ($0 cost).",
+        repoUrl: "https://github.com/git-andres-patino/guardarropa",
+        liveUrl: "https://git-andres-patino.github.io/guardarropa/",
+        diagram: "docs/diagrams/percha_multimodal_architecture.svg",
+        diagramCaption: "Multimodal Vision + Cost Guardrails Architecture (Percha)",
+        stack: ["Gemini Multimodal", "React 19", "TypeScript", "Capacitor iOS", "IndexedDB", "Cost Guardrails"]
       },
       {
         featured: false,
@@ -344,7 +398,7 @@ const PORTFOLIO_CONTENT = {
       },
       {
         featured: false,
-        category: "product",
+        category: "data-ai",
         catLabel: "iOS + AI App · Live Demo",
         lang: "TypeScript · React · Capacitor · Gemini",
         name: "km0",
@@ -379,7 +433,7 @@ const PORTFOLIO_CONTENT = {
       },
       {
         featured: false,
-        category: "data-ai",
+        category: "product",
         catLabel: "Technical Dossier · Static Web",
         lang: "HTML · CSS · Vanilla JS",
         name: "portafolio",
